@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0", "id": "sample-lukas-de",
+  "meta": { "title": "Maschinenbau", "resumeLanguage": "de", "country": "DACH", "area": "engineering", "level": "mid", "template": "tabular", "showPhoto": false },
+  "basics": {
+    "name": "Lukas Hoffmann", "headline": "Maschinenbauingenieur (M.Sc.)", "email": "lukas.hoffmann@beispiel.de", "phone": "+49 151 2345 6789",
+    "location": { "city": "Stuttgart", "countryCode": "DE" },
+    "profiles": [{ "network": "LinkedIn", "url": "https://linkedin.com/in/lukashoffmann" }],
+    "summary": "Maschinenbauingenieur mit 6 Jahren Erfahrung in Konstruktion und Prozessoptimierung in der Automobilzulieferindustrie. Schwerpunkt Lean Production und SolidWorks."
+  },
+  "personal": { "birthDate": "1993-07-21", "nationality": "deutsch", "drivingLicense": "Klasse B" },
+  "target": {},
+  "work": [
+    { "name": "Kraemer Automotive GmbH", "position": "Konstruktionsingenieur", "location": "Stuttgart", "startDate": "2021-01", "current": true,
+      "highlights": ["Konstruktion von 25 Spannvorrichtungen in SolidWorks, Rüstzeit um 35 % gesenkt.", "Leitung eines Lean-Projekts mit 8 Mitarbeitenden, Ausschuss um 18 % reduziert."] },
+    { "name": "Bauer Maschinenbau AG", "position": "Projektingenieur", "location": "Esslingen", "startDate": "2018-10", "endDate": "2020-06",
+      "highlights": ["Inbetriebnahme von 4 Montagelinien in Deutschland und Polen."] }
+  ],
+  "education": [
+    { "institution": "Universität Stuttgart", "studyType": "M.Sc.", "area": "Maschinenbau", "startDate": "2016-10", "endDate": "2018-09", "score": "Note 1,7" },
+    { "institution": "Hochschule Esslingen", "studyType": "B.Eng.", "area": "Maschinenbau", "startDate": "2013-10", "endDate": "2016-09" }
+  ],
+  "skills": [
+    { "name": "Werkzeuge", "keywords": ["SolidWorks", "AutoCAD", "SAP PP", "MS Project"] },
+    { "name": "Methoden", "keywords": ["Lean", "Six Sigma", "FMEA", "ISO 9001"] }
+  ],
+  "certificates": [{ "name": "Lean Six Sigma Green Belt", "issuer": "TÜV SÜD", "date": "2022-05" }],
+  "languages": [{ "language": "de", "fluency": "native" }, { "language": "en", "fluency": "C1" }, { "language": "pl", "fluency": "A2" }]
+}

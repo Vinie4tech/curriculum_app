@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Lidos em ConfigApp.swift (valores de Config/*.xcconfig, gerados de config/app.json). -->
+	<key>CurriculoAdBanner</key>
+	<string>$(CURRICULO_AD_BANNER)</string>
+	<key>CurriculoAdInterstitial</key>
+	<string>$(CURRICULO_AD_INTERSTITIAL)</string>
+	<key>CurriculoAdNative</key>
+	<string>$(CURRICULO_AD_NATIVE)</string>
+	<key>CurriculoAdAppOpen</key>
+	<string>$(CURRICULO_AD_APP_OPEN)</string>
+	<key>CurriculoAdRewardedInterstitial</key>
+	<string>$(CURRICULO_AD_REWARDED_INTERSTITIAL)</string>
+	<key>GADApplicationIdentifier</key>
+	<string>$(CURRICULO_ADMOB_APP_ID)</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>With your permission, ads become more relevant to you. The app works the same either way.</string>
+	<key>SKAdNetworkItems</key>
+	<array>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>cstr6suwn9.skadnetwork</string>
+		</dict>
+	</array>
+	<!-- Idiomas do app (config/app.json): o iOS mostra a escolha em Ajustes > Currículo ATS > Idioma. -->
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string><string>pt-BR</string><string>pt-PT</string><string>es</string><string>fr</string>
+		<string>de</string><string>it</string><string>nl</string><string>pl</string><string>ro</string>
+		<string>ru</string><string>uk</string><string>tr</string><string>ar</string><string>hi</string>
+		<string>id</string><string>vi</string><string>th</string><string>ja</string><string>ko</string><string>zh-Hans</string>
+	</array>
+	<key>CFBundleAllowMixedLocalizations</key>
+	<true/>
+	<!-- screen_view próprio por tela (Metricas.tela). -->
+	<key>FirebaseAutomaticScreenReportingEnabled</key>
+	<false/>
+	<!-- Consent Mode: anúncios negados até o UMP decidir (MetricasFirebase atualiza depois). -->
+	<key>GOOGLE_ANALYTICS_DEFAULT_ALLOW_ANALYTICS_STORAGE</key>
+	<true/>
+	<key>GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_STORAGE</key>
+	<false/>
+	<key>GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_USER_DATA</key>
+	<false/>
+	<key>GOOGLE_ANALYTICS_DEFAULT_ALLOW_AD_PERSONALIZATION_SIGNALS</key>
+	<false/>
+	<key>FirebaseAppDelegateProxyEnabled</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<false/>
+	<key>UIFileSharingEnabled</key>
+	<false/>
+</dict>
+</plist>

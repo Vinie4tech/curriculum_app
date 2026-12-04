@@ -1,0 +1,73 @@
+{
+  "$comentario": "Presets de área. Nomes de grupo são chaves de i18n (resume.skillGroup.*). Sugestões técnicas são termos neutros (iguais em qualquer idioma); competências comportamentais vêm de resume.softSkills no arquivo do idioma.",
+  "schemaVersion": "1.0",
+  "presets": [
+    { "id": "it", "icon": { "android": "Code", "ios": "chevron.left.forwardslash.chevron.right" }, "skillsFirst": true,
+      "sections": ["projects", "certificates"], "links": ["github", "portfolio"],
+      "skillGroups": [
+        { "key": "languages", "suggestions": ["Kotlin", "Swift", "Java", "TypeScript", "JavaScript", "Python", "Go", "C#", "PHP", "SQL", "Rust", "C++"] },
+        { "key": "frameworks", "suggestions": ["React", "Vue", "Angular", "Node.js", "Spring Boot", ".NET", "Django", "Laravel", "Jetpack Compose", "SwiftUI", "Flutter", "Next.js"] },
+        { "key": "cloud", "suggestions": ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "Terraform", "CI/CD", "Linux", "PostgreSQL", "MongoDB", "Redis", "Kafka"] },
+        { "key": "tools", "suggestions": ["Git", "Jira", "Figma", "Scrum", "Kanban", "REST", "GraphQL", "TDD", "Microservices", "Power BI"] }
+      ],
+      "certificates": ["AWS Certified Solutions Architect", "Microsoft Azure Fundamentals (AZ-900)", "Google Cloud Associate", "Certified Kubernetes Administrator (CKA)", "Professional Scrum Master (PSM I)", "CompTIA Security+", "ITIL 4 Foundation"] },
+    { "id": "admin", "icon": { "android": "BusinessCenter", "ios": "briefcase" },
+      "sections": ["certificates"],
+      "skillGroups": [
+        { "key": "systems", "suggestions": ["Excel", "Power BI", "SAP", "Oracle ERP", "TOTVS", "Google Workspace", "Microsoft 365", "QuickBooks", "Salesforce"] },
+        { "key": "areas", "suggestions": ["Accounts payable", "Accounts receivable", "Payroll", "Budgeting", "Reporting", "Procurement", "Compliance", "Auditing"] }
+      ],
+      "certificates": ["CPA", "ACCA", "CFA Level I", "Microsoft Office Specialist"] },
+    { "id": "sales", "icon": { "android": "TrendingUp", "ios": "chart.line.uptrend.xyaxis" },
+      "sections": ["certificates"],
+      "skillGroups": [
+        { "key": "systems", "suggestions": ["Salesforce", "HubSpot", "Pipedrive", "RD Station", "Google Ads", "Meta Ads", "Google Analytics", "SEO", "Excel"] },
+        { "key": "areas", "suggestions": ["B2B", "B2C", "Key accounts", "Prospecting", "Negotiation", "Inside sales", "Field sales", "E-commerce", "Content marketing"] }
+      ] },
+    { "id": "health", "icon": { "android": "MedicalServices", "ios": "cross.case" },
+      "sections": ["certificates", "volunteer"], "license": true,
+      "skillGroups": [
+        { "key": "areas", "suggestions": ["Patient care", "ICU", "Emergency", "Pediatrics", "Surgery", "Pharmacy", "Laboratory", "Physiotherapy", "Nutrition"] },
+        { "key": "systems", "suggestions": ["Electronic health records", "Epic", "Tasy", "Infection control", "Medication administration"] }
+      ],
+      "certificates": ["BLS", "ACLS", "PALS"] },
+    { "id": "engineering", "icon": { "android": "Engineering", "ios": "gearshape.2" },
+      "sections": ["projects", "certificates"], "license": true,
+      "skillGroups": [
+        { "key": "tools", "suggestions": ["AutoCAD", "SolidWorks", "Revit", "MATLAB", "ANSYS", "PLC", "SCADA", "MS Project", "Primavera P6"] },
+        { "key": "areas", "suggestions": ["Lean", "Six Sigma", "ISO 9001", "Maintenance", "Quality", "Project management", "HSE", "Process improvement"] }
+      ],
+      "certificates": ["PMP", "Lean Six Sigma Green Belt", "NEBOSH IGC"] },
+    { "id": "education", "icon": { "android": "School", "ios": "graduationcap" },
+      "sections": ["certificates", "volunteer"],
+      "skillGroups": [
+        { "key": "areas", "suggestions": ["Lesson planning", "Classroom management", "Assessment", "Special education", "E-learning", "Curriculum design"] },
+        { "key": "tools", "suggestions": ["Google Classroom", "Moodle", "Canva", "Microsoft Teams", "Kahoot"] }
+      ],
+      "certificates": ["CELTA", "TEFL", "DELTA"] },
+    { "id": "hospitality", "icon": { "android": "RoomService", "ios": "fork.knife" },
+      "sections": ["certificates"],
+      "skillGroups": [
+        { "key": "areas", "suggestions": ["Customer service", "Front desk", "Food & beverage", "Housekeeping", "Cashier", "Events", "Upselling", "Food safety"] },
+        { "key": "systems", "suggestions": ["Opera PMS", "POS", "Booking.com Extranet", "Excel"] }
+      ] },
+    { "id": "logistics", "icon": { "android": "LocalShipping", "ios": "shippingbox" },
+      "sections": ["certificates"], "drivingLicense": true,
+      "skillGroups": [
+        { "key": "areas", "suggestions": ["Warehouse", "Inventory", "Forklift", "Picking & packing", "Fleet management", "Supply chain", "Production line", "Safety procedures"] },
+        { "key": "systems", "suggestions": ["SAP WM", "WMS", "Excel", "ERP"] }
+      ] },
+    { "id": "creative", "icon": { "android": "Palette", "ios": "paintpalette" },
+      "sections": ["projects"], "links": ["portfolio", "behance"],
+      "skillGroups": [
+        { "key": "tools", "suggestions": ["Figma", "Adobe Photoshop", "Illustrator", "InDesign", "After Effects", "Premiere Pro", "Blender", "Canva"] },
+        { "key": "areas", "suggestions": ["UI design", "UX research", "Branding", "Motion design", "Copywriting", "Social media", "Video editing"] }
+      ] },
+    { "id": "general", "icon": { "android": "Work", "ios": "person.text.rectangle" },
+      "sections": ["volunteer"],
+      "skillGroups": [
+        { "key": "tools", "suggestions": ["Excel", "Word", "PowerPoint", "Google Workspace"] }
+      ] }
+  ],
+  "levels": ["student", "junior", "mid", "senior", "executive"]
+}

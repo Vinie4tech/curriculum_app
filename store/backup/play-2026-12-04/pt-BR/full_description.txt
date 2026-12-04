@@ -1,0 +1,1 @@
+Gere currículos de forma simples e fácil, gerando arquivos PDF podendo compartilhar em e-mail ou redes sociais, os arquivos PDF gerados ficam salvos em seu dispostivo na pasta /Documentos.

@@ -1,0 +1,1 @@
+# IDs vêm de config/app.json (lido no Fastfile). Chaves: pc-api.json e asc-api.json na raiz (fora do Git) ou variáveis de ambiente.

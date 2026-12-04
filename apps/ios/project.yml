@@ -1,0 +1,103 @@
+# App iOS nativo do Currículo ATS. Os IDs (bundle, versão, AdMob) vêm de config/app.json, escritos em
+# Config/App.generated.xcconfig por scripts/preparar.mjs. Gere o projeto com `xcodegen` nesta pasta
+# (o Xcode Cloud faz isso em ci_scripts/ci_post_clone.sh: dá para desenvolver no Linux sem o .xcodeproj).
+name: Curriculo
+options:
+  bundleIdPrefix: com.vinie
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+
+configs:
+  Debug: debug
+  Release: release
+
+configFiles:
+  Debug: Config/Debug.xcconfig
+  Release: Config/Release.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+    TARGETED_DEVICE_FAMILY: "1,2"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+
+packages:
+  CurriculoKit:
+    path: CurriculoKit
+  GoogleMobileAds:
+    url: https://github.com/googleads/swift-package-manager-google-mobile-ads
+    exactVersion: 13.13.0
+  GoogleUserMessagingPlatform:
+    url: https://github.com/googleads/swift-package-manager-google-user-messaging-platform
+    exactVersion: 3.1.0
+  Firebase:
+    url: https://github.com/firebase/firebase-ios-sdk
+    exactVersion: 13.2.0
+
+targets:
+  Curriculo:
+    type: application
+    platform: iOS
+    sources:
+      - path: Curriculo
+      # A base única inteira (perfis, presets, editor, i18n e o motor HTML/JS), como pasta no bundle.
+      - path: ../../shared
+        name: shared
+        type: folder
+        buildPhase: resources
+      # Fora do Git (docs/CREDENCIAIS.md). Sem ele o app roda sem Firebase.
+      - path: Config/GoogleService-Info.plist
+        buildPhase: resources
+        optional: true
+    dependencies:
+      - package: CurriculoKit
+      - package: GoogleMobileAds
+      - package: GoogleUserMessagingPlatform
+      - package: Firebase
+        product: FirebaseAnalytics
+      - package: Firebase
+        product: FirebaseCrashlytics
+    settings:
+      base:
+        PRODUCT_NAME: Curriculo
+        PRODUCT_BUNDLE_IDENTIFIER: $(CURRICULO_BUNDLE_ID)$(CURRICULO_SUFIXO)
+        INFOPLIST_FILE: Curriculo/Info.plist
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Currículo ATS
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad: UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.productivity
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: The photo you choose is placed only on your résumé, on this device.
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        CODE_SIGN_STYLE: Automatic
+        DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+        # O script do Crashlytics lê arquivos do pacote SPM fora do sandbox de scripts (recomendação do Firebase).
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+    postBuildScripts:
+      # dSYM para o Crashlytics só no archive de Release e só com o plist do Firebase.
+      - name: Crashlytics dSYM
+        basedOnDependencyAnalysis: false
+        shell: /bin/sh
+        script: |
+          if [ "${CONFIGURATION}" = "Release" ] && [ "${ACTION}" = "install" ] && [ -f "${SRCROOT}/Config/GoogleService-Info.plist" ]; then
+            "${BUILD_DIR%/Build/*}/SourcePackages/checkouts/firebase-ios-sdk/Crashlytics/run"
+          fi
+        inputFiles:
+          - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}
+          - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${PRODUCT_NAME}
+          - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist
+          - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist
+          - $(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)

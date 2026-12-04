@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0", "id": "sample-ana-br",
+  "meta": { "title": "Assistente administrativa", "resumeLanguage": "pt-BR", "country": "BR", "area": "admin", "level": "junior", "template": "classic", "showPhoto": false },
+  "basics": {
+    "name": "Ana Carolina Souza", "headline": "Assistente Administrativa", "email": "ana.souza@exemplo.com.br", "phone": "(31) 98888-1234",
+    "location": { "city": "Belo Horizonte", "region": "MG", "countryCode": "BR" },
+    "profiles": [{ "network": "LinkedIn", "url": "https://linkedin.com/in/anacsouza" }],
+    "summary": "Assistente administrativa com 2 anos de experiência em contas a pagar, conciliação bancária e atendimento a fornecedores. Organizada, com domínio de Excel e SAP. Busco crescer na área financeira."
+  },
+  "personal": { "drivingLicense": "B", "maritalStatus": "single" },
+  "target": { "position": "Assistente Administrativo-Financeiro" },
+  "work": [
+    { "name": "Construtora Horizonte Ltda.", "position": "Assistente Administrativa", "location": "Belo Horizonte, MG", "startDate": "2023-02", "current": true,
+      "highlights": ["Processo cerca de 350 notas fiscais por mês no SAP, sem atrasos de pagamento desde 2024.", "Reduzi em 30% o tempo da conciliação bancária com uma planilha automatizada em Excel.", "Atendo 40 fornecedores e organizo os documentos para a auditoria anual."] },
+    { "name": "Supermercados Bom Preço", "position": "Jovem Aprendiz – Administrativo", "location": "Contagem, MG", "startDate": "2021-03", "endDate": "2022-12",
+      "highlights": ["Controle de estoque do escritório e lançamento de 200 pedidos por mês."] }
+  ],
+  "education": [{ "institution": "Centro Universitário UNA", "studyType": "Tecnólogo", "area": "Gestão Financeira", "startDate": "2022-02", "current": true }],
+  "skills": [
+    { "name": "Sistemas", "keywords": ["Excel avançado", "SAP", "Google Workspace", "Power BI"] },
+    { "name": "Áreas de atuação", "keywords": ["Contas a pagar", "Conciliação bancária", "Atendimento a fornecedores", "Arquivo e documentação"] }
+  ],
+  "languages": [{ "language": "pt", "fluency": "native" }, { "language": "en", "fluency": "A2" }]
+}

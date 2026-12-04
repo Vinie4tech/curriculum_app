@@ -1,0 +1,54 @@
+{
+  "$comentario": "Fonte única de IDs do app. Lida por apps/android (Gradle), apps/ios/scripts/preparar.mjs e fastlane. Não há segredo aqui.",
+  "nome": "Currículo ATS",
+  "versao": "2.0.0",
+  "build": 200,
+  "android": {
+    "applicationId": "com.vinie.curriculumapp",
+    "playConsoleAppId": "4975941796860130168",
+    "admob": {
+      "appId": "ca-app-pub-9515612908682608~5365910072",
+      "banner": "ca-app-pub-9515612908682608/2388392945",
+      "intersticial": "ca-app-pub-9515612908682608/3544550184",
+      "nativo": "ca-app-pub-9515612908682608/6495366288",
+      "intersticialPremiado": "ca-app-pub-9515612908682608/6216164684",
+      "appOpen": "ca-app-pub-9515612908682608/4148404542"
+    }
+  },
+  "ios": {
+    "bundleId": "com.vinie.curriculumapp",
+    "appStoreId": "6476445274",
+    "team": "KPX8MP8FP4",
+    "admob": {
+      "appId": "ca-app-pub-9515612908682608~8202798738",
+      "banner": "ca-app-pub-9515612908682608/9101765672",
+      "intersticial": "ca-app-pub-9515612908682608/3252094079",
+      "nativo": "ca-app-pub-9515612908682608/9939787275",
+      "intersticialPremiado": "ca-app-pub-9515612908682608/3565950617",
+      "appOpen": "ca-app-pub-9515612908682608/7433043438"
+    }
+  },
+  "idiomas": [
+    "en",
+    "pt-BR",
+    "pt-PT",
+    "es",
+    "fr",
+    "de",
+    "it",
+    "nl",
+    "pl",
+    "ro",
+    "ru",
+    "uk",
+    "tr",
+    "ar",
+    "hi",
+    "id",
+    "vi",
+    "th",
+    "ja",
+    "ko",
+    "zh-Hans"
+  ]
+}

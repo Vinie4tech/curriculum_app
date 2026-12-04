@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0", "id": "sample-omar-eg-ar",
+  "meta": { "title": "Android Developer", "resumeLanguage": "ar", "country": "EG", "area": "it", "level": "mid", "template": "classic", "showPhoto": false },
+  "basics": {
+    "name": "عمر حسن", "headline": "مطور تطبيقات أندرويد (Kotlin)", "email": "omar.hassan@example.com", "phone": "+20 100 123 4567",
+    "location": { "city": "Cairo", "countryCode": "EG" },
+    "profiles": [{ "network": "LinkedIn", "url": "https://linkedin.com/in/omarhassan" }, { "network": "GitHub", "url": "https://github.com/omarhassan" }],
+    "summary": "مطور أندرويد بخبرة 4 سنوات في بناء تطبيقات الدفع والتوصيل باستخدام Kotlin و Jetpack Compose، يستخدمها أكثر من مليوني شخص في مصر والخليج."
+  },
+  "personal": { "nationality": "مصري", "militaryStatus": "completed", "maritalStatus": "single", "birthDate": "1997-11-03" },
+  "target": {},
+  "work": [
+    { "name": "Fawry", "position": "Android Developer", "location": "Cairo", "startDate": "2022-03", "current": true,
+      "highlights": ["Rebuilt the bill-payment flow in Jetpack Compose, raising conversion by 12%.", "Reduced app crashes by 60% with Crashlytics monitoring and better offline handling."] },
+    { "name": "Breadfast", "position": "Junior Android Developer", "location": "Cairo", "startDate": "2021-01", "endDate": "2022-02",
+      "highlights": ["Delivered live order tracking with Google Maps for 300k monthly users."] }
+  ],
+  "education": [{ "institution": "Cairo University", "studyType": "B.Sc.", "area": "Computer Science", "startDate": "2015-09", "endDate": "2019-06" }],
+  "skills": [
+    { "name": "Programming languages", "keywords": ["Kotlin", "Java", "SQL"] },
+    { "name": "Android", "keywords": ["Jetpack Compose", "Coroutines", "Hilt", "Room", "Retrofit", "Firebase"] }
+  ],
+  "languages": [{ "language": "ar", "fluency": "native" }, { "language": "en", "fluency": "C1" }]
+}

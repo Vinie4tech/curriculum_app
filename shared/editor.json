@@ -1,0 +1,94 @@
+{
+  "$comentario": "Formulários do editor, desenhados de forma genérica pelos apps (Compose e SwiftUI). Caminhos no JSON do currículo; 'a[k=v]' escolhe (ou cria) o item da lista a com k = v. Rótulos são chaves de i18n (procuradas em ui.* e depois em resume.*). 'profileField' esconde o campo quando o perfil do país diz hidden e mostra aviso em discouraged/recommended. 'presets' limita aos presets de área listados. Tipos: text, multiline, email, phone, url, month (AAAA-MM), date (AAAA-MM-DD), bool, tristate, choice, photo, language, bullets, tags.",
+  "schemaVersion": "1.0",
+  "sections": [
+    { "id": "header", "title": "editor.contact", "kind": "form", "icon": { "android": "Person", "ios": "person.crop.circle" }, "fields": [
+      { "path": "basics.name", "label": "field.name", "type": "text", "required": true },
+      { "path": "basics.headline", "label": "field.headline", "hint": "field.headline.hint", "type": "text" },
+      { "path": "basics.email", "label": "field.email", "type": "email", "required": true },
+      { "path": "basics.phone", "label": "field.phone", "type": "phone" },
+      { "path": "basics.location.city", "label": "field.city", "type": "text" },
+      { "path": "basics.location.region", "label": "field.region", "type": "text" },
+      { "path": "basics.profiles[network=LinkedIn].url", "label": "field.linkedin", "type": "url", "profileField": "linkedin" },
+      { "path": "basics.profiles[network=GitHub].url", "label": "field.github", "type": "url", "presets": ["it"] },
+      { "path": "basics.url", "label": "field.website", "type": "url" },
+      { "path": "basics.photo", "label": "field.photo", "type": "photo", "profileField": "photo" },
+      { "path": "meta.showPhoto", "label": "field.photo.show", "type": "bool", "profileField": "photo" }
+    ] },
+    { "id": "target", "title": "section.target", "kind": "form", "icon": { "android": "Flag", "ios": "scope" }, "fields": [
+      { "path": "target.position", "label": "field.position", "type": "text" },
+      { "path": "target.salary", "label": "field.salary", "type": "text", "profileField": "salary" },
+      { "path": "target.relocate", "label": "field.relocate", "type": "tristate", "profileField": "availability" },
+      { "path": "target.travel", "label": "field.travel", "type": "tristate", "profileField": "availability" },
+      { "path": "target.remote", "label": "field.remote", "type": "tristate", "profileField": "availability" },
+      { "path": "target.availableFrom", "label": "field.availableFrom", "type": "text", "profileField": "availability" }
+    ] },
+    { "id": "summary", "title": "section.summary", "kind": "form", "icon": { "android": "Notes", "ios": "text.alignleft" }, "fields": [
+      { "path": "basics.summary", "label": "field.summary", "hint": "field.summary.hint", "type": "multiline" }
+    ] },
+    { "id": "work", "title": "section.work", "kind": "list", "path": "work", "icon": { "android": "Work", "ios": "briefcase" },
+      "itemTitle": "position", "itemSubtitle": "name", "itemDates": ["startDate", "endDate", "current"], "fields": [
+      { "path": "position", "label": "field.jobTitle", "type": "text", "required": true },
+      { "path": "name", "label": "field.company", "type": "text" },
+      { "path": "location", "label": "field.location", "type": "text" },
+      { "path": "startDate", "label": "field.start", "type": "month" },
+      { "path": "current", "label": "field.current", "type": "bool" },
+      { "path": "endDate", "label": "field.end", "type": "month", "hiddenWhen": "current" },
+      { "path": "highlights", "label": "field.highlights", "hint": "field.highlight.hint", "type": "bullets" }
+    ] },
+    { "id": "education", "title": "section.education", "kind": "list", "path": "education", "icon": { "android": "School", "ios": "graduationcap" },
+      "itemTitle": "area", "itemSubtitle": "institution", "itemDates": ["startDate", "endDate", "current"], "fields": [
+      { "path": "studyType", "label": "field.degree", "type": "text" },
+      { "path": "area", "label": "field.studyArea", "type": "text" },
+      { "path": "institution", "label": "field.institution", "type": "text", "required": true },
+      { "path": "startDate", "label": "field.start", "type": "month" },
+      { "path": "current", "label": "field.studying", "type": "bool" },
+      { "path": "endDate", "label": "field.end", "type": "month", "hiddenWhen": "current" },
+      { "path": "score", "label": "field.score", "type": "text" }
+    ] },
+    { "id": "skills", "title": "section.skills", "kind": "list", "path": "skills", "icon": { "android": "Psychology", "ios": "star" },
+      "itemTitle": "name", "itemSubtitle": "keywords", "fields": [
+      { "path": "name", "label": "field.skillGroup", "type": "text" },
+      { "path": "keywords", "label": "section.skills", "type": "tags", "suggestionsFrom": "preset" }
+    ] },
+    { "id": "languages", "title": "section.languages", "kind": "list", "path": "languages", "icon": { "android": "Translate", "ios": "character.bubble" },
+      "itemTitle": "language", "itemSubtitle": "fluency", "fields": [
+      { "path": "language", "label": "field.language", "type": "language", "required": true },
+      { "path": "fluency", "label": "field.level", "type": "choice", "options": ["native", "C2", "C1", "B2", "B1", "A2", "A1"], "optionLabel": "fluency." }
+    ] },
+    { "id": "projects", "title": "section.projects", "kind": "list", "path": "projects", "optional": true, "icon": { "android": "Code", "ios": "hammer" },
+      "itemTitle": "name", "itemSubtitle": "url", "fields": [
+      { "path": "name", "label": "field.project", "type": "text", "required": true },
+      { "path": "url", "label": "field.url", "type": "url" },
+      { "path": "description", "label": "field.description", "type": "multiline" },
+      { "path": "keywords", "label": "field.keywords", "type": "tags" },
+      { "path": "highlights", "label": "field.highlights", "type": "bullets" }
+    ] },
+    { "id": "certificates", "title": "section.certificates", "kind": "list", "path": "certificates", "optional": true, "icon": { "android": "Verified", "ios": "checkmark.seal" },
+      "itemTitle": "name", "itemSubtitle": "issuer", "fields": [
+      { "path": "name", "label": "field.certificate", "type": "text", "required": true, "suggestionsFrom": "presetCertificates" },
+      { "path": "issuer", "label": "field.issuer", "type": "text" },
+      { "path": "date", "label": "field.date", "type": "month" }
+    ] },
+    { "id": "volunteer", "title": "section.volunteer", "kind": "list", "path": "volunteer", "optional": true, "icon": { "android": "VolunteerActivism", "ios": "heart" },
+      "itemTitle": "position", "itemSubtitle": "organization", "itemDates": ["startDate", "endDate", "current"], "fields": [
+      { "path": "position", "label": "field.role", "type": "text" },
+      { "path": "organization", "label": "field.organization", "type": "text", "required": true },
+      { "path": "startDate", "label": "field.start", "type": "month" },
+      { "path": "current", "label": "field.current", "type": "bool" },
+      { "path": "endDate", "label": "field.end", "type": "month", "hiddenWhen": "current" },
+      { "path": "summary", "label": "field.description", "type": "multiline" }
+    ] },
+    { "id": "personal", "title": "section.personal", "kind": "form", "icon": { "android": "Badge", "ios": "person.text.rectangle" }, "fields": [
+      { "path": "personal.birthDate", "label": "field.birthDate", "type": "date", "profileField": "birthDate" },
+      { "path": "personal.nationality", "label": "field.nationality", "type": "text", "profileField": "nationality" },
+      { "path": "personal.maritalStatus", "label": "field.maritalStatus", "type": "choice", "options": ["single", "married", "partnership", "divorced", "widowed"], "optionLabel": "marital.", "profileField": "maritalStatus" },
+      { "path": "personal.gender", "label": "field.gender", "type": "choice", "options": ["female", "male", "other"], "optionLabel": "gender.", "profileField": "gender" },
+      { "path": "personal.militaryStatus", "label": "field.militaryStatus", "type": "choice", "options": ["completed", "exempted", "postponed", "notApplicable"], "optionLabel": "military.", "profileField": "militaryStatus" },
+      { "path": "personal.taxId", "label": "field.taxId", "type": "text", "profileField": "taxId" },
+      { "path": "personal.drivingLicense", "label": "field.drivingLicense", "type": "text", "profileField": "drivingLicense" },
+      { "path": "personal.workAuthorization", "label": "field.workAuthorization", "type": "text", "profileField": "workAuthorization" }
+    ] }
+  ],
+  "languageCodes": ["en", "es", "pt", "fr", "de", "it", "nl", "pl", "ro", "ru", "uk", "tr", "ar", "he", "fa", "hi", "ur", "bn", "ta", "id", "ms", "vi", "th", "fil", "ja", "ko", "zh", "sv", "no", "da", "fi", "cs", "sk", "hu", "el", "bg", "hr", "sr", "lt", "lv", "et", "sw", "am", "yo", "ha", "ca", "eu", "gl"]
+}

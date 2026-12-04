@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0", "id": "sample-mike-us",
+  "meta": { "title": "Sales Manager", "resumeLanguage": "en", "country": "US", "area": "sales", "level": "senior", "template": "executive", "showPhoto": false },
+  "basics": {
+    "name": "Michael Turner", "headline": "Regional Sales Manager", "email": "michael.turner@example.com", "phone": "+1 (312) 555-0147",
+    "location": { "city": "Chicago", "region": "IL", "countryCode": "US" },
+    "profiles": [{ "network": "LinkedIn", "url": "https://www.linkedin.com/in/michaelturner" }],
+    "summary": "Regional sales manager with 11 years of B2B experience in industrial equipment. Built and coached teams of up to 14 reps, consistently beating quota and opening new markets in the Midwest.",
+    "photo": "data:image/png;base64,iVBORw0KGgo="
+  },
+  "personal": { "birthDate": "1987-04-12", "maritalStatus": "married" },
+  "target": {},
+  "work": [
+    { "name": "Northline Industrial Supply", "position": "Regional Sales Manager", "location": "Chicago, IL", "startDate": "2019-03", "current": true,
+      "highlights": ["Grew regional revenue from $18M to $31M in 4 years (+72%).", "Hired and coached 14 account executives; 11 reached President's Club.", "Cut average sales cycle from 94 to 61 days with a new qualification playbook in Salesforce."] },
+    { "name": "Midwest Tooling Co.", "position": "Senior Account Executive", "location": "Milwaukee, WI", "startDate": "2014-06", "endDate": "2019-02",
+      "highlights": ["Closed the company's largest contract ($4.2M, 3 years) with a Fortune 500 manufacturer.", "Exceeded annual quota 5 years in a row (avg. 128%)."] }
+  ],
+  "education": [{ "institution": "University of Illinois Urbana-Champaign", "studyType": "B.S.", "area": "Business Administration", "startDate": "2006-08", "endDate": "2010-05" }],
+  "skills": [
+    { "name": "Sales", "keywords": ["B2B", "Key accounts", "Negotiation", "Forecasting", "Pipeline management"] },
+    { "name": "Tools", "keywords": ["Salesforce", "HubSpot", "Excel", "Power BI"] }
+  ],
+  "languages": [{ "language": "en", "fluency": "native" }, { "language": "es", "fluency": "B2" }],
+  "certificates": [{ "name": "Certified Sales Leader", "issuer": "Sales Management Association", "date": "2021-09" }]
+}

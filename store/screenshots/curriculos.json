@@ -1,0 +1,2283 @@
+{
+ "en-GB": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Digital Marketing Manager",
+    "resumeLanguage": "en",
+    "country": "GB",
+    "countryCode": "GB",
+    "area": "sales",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Sophie Clarke",
+    "headline": "Digital Marketing Manager",
+    "email": "sophie.clarke@example.co.uk",
+    "phone": "+44 7700 900123",
+    "location": {
+     "city": "London",
+     "countryCode": "GB"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/sophieclarke"
+     }
+    ],
+    "summary": "Digital marketing manager with 7 years in e-commerce. Plans and runs paid, SEO and email campaigns that grow revenue while cutting acquisition cost."
+   },
+   "work": [
+    {
+     "name": "Brightwell Retail Ltd",
+     "position": "Digital Marketing Manager",
+     "location": "London",
+     "startDate": "2021-02",
+     "highlights": [
+      "Grew online revenue by 46% in two years through SEO and paid search.",
+      "Cut cost per acquisition by 28% by rebuilding the PPC account structure."
+     ],
+     "current": true
+    },
+    {
+     "name": "Northgate Media",
+     "position": "Marketing Executive",
+     "location": "Manchester",
+     "startDate": "2017-09",
+     "highlights": [
+      "Launched an email programme reaching 120,000 subscribers with a 31% open rate."
+     ],
+     "endDate": "2021-01"
+    }
+   ],
+   "education": [
+    {
+     "institution": "University of Leeds",
+     "studyType": "BA (Hons)",
+     "area": "Marketing",
+     "startDate": "2014-09",
+     "endDate": "2017-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Marketing",
+     "keywords": [
+      "SEO",
+      "PPC",
+      "Email marketing",
+      "Content strategy"
+     ]
+    },
+    {
+     "name": "Tools",
+     "keywords": [
+      "Google Analytics",
+      "HubSpot",
+      "Google Ads",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "en",
+     "fluency": "native"
+    },
+    {
+     "language": "fr",
+     "fluency": "B1"
+    }
+   ]
+  },
+  "vaga": "SEO PPC HubSpot Excel Email Looker"
+ },
+ "es-ES": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Enfermera de Urgencias",
+    "resumeLanguage": "es",
+    "country": "ES",
+    "countryCode": "ES",
+    "area": "health",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Lucía Martín García",
+    "headline": "Enfermera de Urgencias",
+    "email": "lucia.martin@ejemplo.es",
+    "phone": "+34 612 345 678",
+    "location": {
+     "city": "Madrid",
+     "countryCode": "ES"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/luciamartin"
+     }
+    ],
+    "summary": "Enfermera con 8 años de experiencia en urgencias y cuidados intensivos. Acostumbrada a trabajar bajo presión, con triaje y coordinación de equipos."
+   },
+   "work": [
+    {
+     "name": "Hospital Universitario La Paz",
+     "position": "Enfermera de Urgencias",
+     "location": "Madrid",
+     "startDate": "2019-05",
+     "highlights": [
+      "Triaje de más de 60 pacientes por turno con el sistema Manchester.",
+      "Formación de 12 enfermeras nuevas en el protocolo de código ictus."
+     ],
+     "current": true
+    },
+    {
+     "name": "Hospital Clínico San Carlos",
+     "position": "Enfermera UCI",
+     "location": "Madrid",
+     "startDate": "2016-06",
+     "highlights": [
+      "Atención a pacientes críticos con ventilación mecánica y monitorización avanzada."
+     ],
+     "endDate": "2019-04"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Universidad Complutense de Madrid",
+     "studyType": "Grado",
+     "area": "Enfermería",
+     "startDate": "2012-09",
+     "endDate": "2016-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Clínicas",
+     "keywords": [
+      "Urgencias",
+      "UCI",
+      "Triaje",
+      "Soporte vital avanzado"
+     ]
+    },
+    {
+     "name": "Herramientas",
+     "keywords": [
+      "SAP",
+      "Selene",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "es",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ],
+   "personal": {
+    "drivingLicense": "B"
+   }
+  },
+  "vaga": "UCI Triaje SAP Excel Urgencias BLS"
+ },
+ "es-419": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Analista de Datos",
+    "resumeLanguage": "es",
+    "country": "LATAM",
+    "countryCode": "MX",
+    "area": "it",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Diego Ramírez Torres",
+    "headline": "Analista de Datos",
+    "email": "diego.ramirez@ejemplo.mx",
+    "phone": "+52 55 1234 5678",
+    "location": {
+     "city": "Ciudad de México",
+     "countryCode": "MX"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/diegoramirez"
+     }
+    ],
+    "summary": "Analista de datos con 5 años de experiencia en retail y finanzas. Convierto datos en tableros y decisiones claras para negocio."
+   },
+   "work": [
+    {
+     "name": "Grupo Comercial Andina",
+     "position": "Analista de Datos Sr.",
+     "location": "Ciudad de México",
+     "startDate": "2021-03",
+     "highlights": [
+      "Automaticé 40 reportes semanales con Python y SQL, ahorrando 25 horas al mes.",
+      "Creé tableros en Power BI usados por 200 gerentes de tienda."
+     ],
+     "current": true
+    },
+    {
+     "name": "Banco Horizonte",
+     "position": "Analista de Datos",
+     "location": "Monterrey",
+     "startDate": "2019-01",
+     "highlights": [
+      "Modelo de riesgo que redujo la morosidad en 12%."
+     ],
+     "endDate": "2021-02"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Instituto Tecnológico de Monterrey",
+     "studyType": "Licenciatura",
+     "area": "Ingeniería Industrial",
+     "startDate": "2014-08",
+     "endDate": "2018-12"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Datos",
+     "keywords": [
+      "SQL",
+      "Python",
+      "Power BI",
+      "Excel"
+     ]
+    },
+    {
+     "name": "Métodos",
+     "keywords": [
+      "ETL",
+      "Estadística",
+      "Pronósticos"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "es",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "SQL Python Power BI Excel ETL Azure"
+ },
+ "fr": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Comptable",
+    "resumeLanguage": "fr",
+    "country": "FR",
+    "countryCode": "FR",
+    "area": "admin",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Camille Laurent",
+    "headline": "Comptable",
+    "email": "camille.laurent@exemple.fr",
+    "phone": "+33 6 12 34 56 78",
+    "location": {
+     "city": "Lyon",
+     "countryCode": "FR"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/camillelaurent"
+     }
+    ],
+    "summary": "Comptable avec 6 ans d’expérience en cabinet et en entreprise. Rigoureuse, je gère la clôture mensuelle, la TVA et le reporting."
+   },
+   "work": [
+    {
+     "name": "Dumont & Associés",
+     "position": "Comptable confirmée",
+     "location": "Lyon",
+     "startDate": "2020-09",
+     "highlights": [
+      "Gestion d’un portefeuille de 45 clients PME, de la saisie au bilan.",
+      "Clôture mensuelle réduite de 8 à 5 jours grâce à de nouvelles procédures."
+     ],
+     "current": true
+    },
+    {
+     "name": "Groupe Valmy",
+     "position": "Assistante comptable",
+     "location": "Villeurbanne",
+     "startDate": "2018-07",
+     "highlights": [
+      "Rapprochements bancaires et déclarations de TVA mensuelles."
+     ],
+     "endDate": "2020-08"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Université Lyon 3",
+     "studyType": "Master",
+     "area": "Comptabilité, contrôle, audit",
+     "startDate": "2016-09",
+     "endDate": "2018-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Comptabilité",
+     "keywords": [
+      "Clôture",
+      "TVA",
+      "Consolidation",
+      "IFRS"
+     ]
+    },
+    {
+     "name": "Outils",
+     "keywords": [
+      "Sage",
+      "Cegid",
+      "SAP",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "fr",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Sage SAP Excel Cegid IFRS Qlik"
+ },
+ "it": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Sviluppatore Web Full Stack",
+    "resumeLanguage": "it",
+    "country": "IT",
+    "countryCode": "IT",
+    "area": "it",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Marco Rossi",
+    "headline": "Sviluppatore Web Full Stack",
+    "email": "marco.rossi@esempio.it",
+    "phone": "+39 333 123 4567",
+    "location": {
+     "city": "Milano",
+     "countryCode": "IT"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/marcorossi"
+     }
+    ],
+    "summary": "Sviluppatore full stack con 6 anni di esperienza su applicazioni web per e-commerce e servizi finanziari."
+   },
+   "work": [
+    {
+     "name": "Lumina Digital S.r.l.",
+     "position": "Sviluppatore Full Stack",
+     "location": "Milano",
+     "startDate": "2020-04",
+     "highlights": [
+      "Migrazione del frontend a React e TypeScript: tempi di caricamento -40%.",
+      "Sviluppo di API in Node.js usate da 300.000 utenti al mese."
+     ],
+     "current": true
+    },
+    {
+     "name": "Fintech Lab S.p.A.",
+     "position": "Sviluppatore Web",
+     "location": "Torino",
+     "startDate": "2018-02",
+     "highlights": [
+      "Realizzazione dell’area clienti per l’home banking."
+     ],
+     "endDate": "2020-03"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Politecnico di Milano",
+     "studyType": "Laurea magistrale",
+     "area": "Ingegneria Informatica",
+     "startDate": "2015-09",
+     "endDate": "2017-12"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Linguaggi",
+     "keywords": [
+      "JavaScript",
+      "TypeScript",
+      "SQL"
+     ]
+    },
+    {
+     "name": "Framework",
+     "keywords": [
+      "React",
+      "Node.js",
+      "Docker"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "it",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "React TypeScript Docker JavaScript SQL AWS"
+ },
+ "nl": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Logistiek Planner",
+    "resumeLanguage": "nl",
+    "country": "NL",
+    "countryCode": "NL",
+    "area": "logistics",
+    "level": "mid",
+    "template": "tabular",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Sanne de Vries",
+    "headline": "Logistiek Planner",
+    "email": "sanne.devries@voorbeeld.nl",
+    "phone": "+31 6 12345678",
+    "location": {
+     "city": "Rotterdam",
+     "countryCode": "NL"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/sannedevries"
+     }
+    ],
+    "summary": "Logistiek planner met 7 jaar ervaring in warehousing en transport. Ik zorg voor een efficiënte planning en tevreden klanten."
+   },
+   "work": [
+    {
+     "name": "Havenstad Logistics B.V.",
+     "position": "Senior Logistiek Planner",
+     "location": "Rotterdam",
+     "startDate": "2020-01",
+     "highlights": [
+      "Planning van 180 vrachten per week voor 25 klanten.",
+      "Leegrijden met 15% verlaagd door slimmere routeplanning."
+     ],
+     "current": true
+    },
+    {
+     "name": "Van Dijk Distributie",
+     "position": "Planner Warehouse",
+     "location": "Breda",
+     "startDate": "2017-05",
+     "highlights": [
+      "Invoering van een nieuw WMS in samenwerking met IT."
+     ],
+     "endDate": "2019-12"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Hogeschool Rotterdam",
+     "studyType": "Bachelor",
+     "area": "Logistiek Management",
+     "startDate": "2013-09",
+     "endDate": "2017-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Logistiek",
+     "keywords": [
+      "Transportplanning",
+      "Voorraadbeheer",
+      "Lean"
+     ]
+    },
+    {
+     "name": "Systemen",
+     "keywords": [
+      "SAP",
+      "WMS",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "nl",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    },
+    {
+     "language": "de",
+     "fluency": "B1"
+    }
+   ]
+  },
+  "vaga": "SAP WMS Excel Lean TMS"
+ },
+ "pl": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Testerka Oprogramowania",
+    "resumeLanguage": "pl",
+    "country": "PL",
+    "countryCode": "PL",
+    "area": "it",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Katarzyna Nowak",
+    "headline": "Testerka Oprogramowania",
+    "email": "katarzyna.nowak@przyklad.pl",
+    "phone": "+48 512 345 678",
+    "location": {
+     "city": "Kraków",
+     "countryCode": "PL"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/katarzynanowak"
+     }
+    ],
+    "summary": "Testerka z 5-letnim doświadczeniem w testach manualnych i automatycznych aplikacji webowych i mobilnych."
+   },
+   "work": [
+    {
+     "name": "Wisła Software Sp. z o.o.",
+     "position": "Starsza Testerka QA",
+     "location": "Kraków",
+     "startDate": "2021-01",
+     "highlights": [
+      "Automatyzacja 600 testów regresyjnych w Selenium i Javie.",
+      "Skrócenie cyklu wydania z 3 do 1 tygodnia."
+     ],
+     "current": true
+    },
+    {
+     "name": "Polmedia S.A.",
+     "position": "Testerka Manualna",
+     "location": "Katowice",
+     "startDate": "2019-03",
+     "highlights": [
+      "Testy aplikacji bankowej na iOS i Androida."
+     ],
+     "endDate": "2020-12"
+    }
+   ],
+   "education": [
+    {
+     "institution": "AGH w Krakowie",
+     "studyType": "Inżynier",
+     "area": "Informatyka",
+     "startDate": "2015-10",
+     "endDate": "2019-02"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Testowanie",
+     "keywords": [
+      "Selenium",
+      "Java",
+      "SQL",
+      "Postman"
+     ]
+    },
+    {
+     "name": "Narzędzia",
+     "keywords": [
+      "Jira",
+      "Git",
+      "Jenkins"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "pl",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Selenium Java Jira SQL Postman Git Cypress"
+ },
+ "ro": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Contabil",
+    "resumeLanguage": "ro",
+    "country": "RO",
+    "countryCode": "RO",
+    "area": "admin",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Andrei Popescu",
+    "headline": "Contabil",
+    "email": "andrei.popescu@exemplu.ro",
+    "phone": "+40 722 123 456",
+    "location": {
+     "city": "București",
+     "countryCode": "RO"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/andreipopescu"
+     }
+    ],
+    "summary": "Contabil cu 6 ani de experiență în contabilitate financiară și raportare pentru companii de servicii și producție."
+   },
+   "work": [
+    {
+     "name": "Carpați Consult SRL",
+     "position": "Contabil Senior",
+     "location": "București",
+     "startDate": "2020-03",
+     "highlights": [
+      "Coordonarea închiderii lunare pentru 30 de firme clienți.",
+      "Implementarea SAP pentru evidența mijloacelor fixe."
+     ],
+     "current": true
+    },
+    {
+     "name": "Danubius Prod SA",
+     "position": "Contabil",
+     "location": "Ploiești",
+     "startDate": "2018-06",
+     "highlights": [
+      "Declarații fiscale și reconcilieri bancare lunare."
+     ],
+     "endDate": "2020-02"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Academia de Studii Economice",
+     "studyType": "Licență",
+     "area": "Contabilitate",
+     "startDate": "2014-10",
+     "endDate": "2017-07"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Contabilitate",
+     "keywords": [
+      "Bilanț",
+      "TVA",
+      "IFRS"
+     ]
+    },
+    {
+     "name": "Programe",
+     "keywords": [
+      "SAP",
+      "Saga",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "ro",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "SAP Excel Saga IFRS Qlik"
+ },
+ "uk": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "IT Project Manager",
+    "resumeLanguage": "uk",
+    "country": "UA",
+    "countryCode": "UA",
+    "area": "it",
+    "level": "senior",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Олена Коваленко",
+    "headline": "IT Project Manager",
+    "email": "olena.kovalenko@example.ua",
+    "phone": "+380 67 123 4567",
+    "location": {
+     "city": "Київ",
+     "countryCode": "UA"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/olenakovalenko"
+     }
+    ],
+    "summary": "Проєктна менеджерка з 8 роками досвіду в ІТ-аутсорсингу. Веду розподілені команди до 20 осіб за Scrum і Kanban."
+   },
+   "work": [
+    {
+     "name": "Dnipro Soft",
+     "position": "Senior Project Manager",
+     "location": "Київ",
+     "startDate": "2020-02",
+     "highlights": [
+      "Запуск 6 продуктів для клієнтів із США та ЄС у строк і бюджет.",
+      "Скоротила час релізу на 30% завдяки впровадженню Kanban."
+     ],
+     "current": true
+    },
+    {
+     "name": "Lviv Code Lab",
+     "position": "Project Manager",
+     "location": "Львів",
+     "startDate": "2016-09",
+     "highlights": [
+      "Керування командою з 12 розробників на проєкті e-commerce."
+     ],
+     "endDate": "2020-01"
+    }
+   ],
+   "education": [
+    {
+     "institution": "КНУ імені Тараса Шевченка",
+     "studyType": "Магістр",
+     "area": "Економічна кібернетика",
+     "startDate": "2010-09",
+     "endDate": "2016-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Управління",
+     "keywords": [
+      "Scrum",
+      "Kanban",
+      "Agile",
+      "Ризики"
+     ]
+    },
+    {
+     "name": "Інструменти",
+     "keywords": [
+      "Jira",
+      "Confluence",
+      "Miro"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "uk",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "Jira Scrum Agile Confluence PMP Kanban"
+ },
+ "tr": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Grafik Tasarımcı",
+    "resumeLanguage": "tr",
+    "country": "TR",
+    "countryCode": "TR",
+    "area": "creative",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Elif Yılmaz",
+    "headline": "Grafik Tasarımcı",
+    "email": "elif.yilmaz@ornek.com.tr",
+    "phone": "+90 532 123 45 67",
+    "location": {
+     "city": "İstanbul",
+     "countryCode": "TR"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/elifyilmaz"
+     }
+    ],
+    "summary": "Marka kimliği ve dijital kampanyalarda 6 yıllık deneyime sahip grafik tasarımcı."
+   },
+   "work": [
+    {
+     "name": "Mavi Ajans",
+     "position": "Kıdemli Grafik Tasarımcı",
+     "location": "İstanbul",
+     "startDate": "2020-05",
+     "highlights": [
+      "15 marka için kurumsal kimlik ve kampanya tasarımı.",
+      "Sosyal medya görsellerinde etkileşimi %35 artırdı."
+     ],
+     "current": true
+    },
+    {
+     "name": "Atlas Yayıncılık",
+     "position": "Grafik Tasarımcı",
+     "location": "Ankara",
+     "startDate": "2018-02",
+     "highlights": [
+      "Dergi ve kitap kapaklarının tasarımı."
+     ],
+     "endDate": "2020-04"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Mimar Sinan Güzel Sanatlar Üniversitesi",
+     "studyType": "Lisans",
+     "area": "Grafik Tasarım",
+     "startDate": "2013-09",
+     "endDate": "2017-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Tasarım",
+     "keywords": [
+      "Marka kimliği",
+      "Tipografi",
+      "UI tasarımı"
+     ]
+    },
+    {
+     "name": "Araçlar",
+     "keywords": [
+      "Photoshop",
+      "Illustrator",
+      "Figma",
+      "After Effects"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "tr",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Photoshop Illustrator Figma Tipografi InDesign"
+ },
+ "hi": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "सॉफ्टवेयर इंजीनियर",
+    "resumeLanguage": "hi",
+    "country": "IN",
+    "countryCode": "IN",
+    "area": "it",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "राहुल शर्मा",
+    "headline": "सॉफ्टवेयर इंजीनियर",
+    "email": "rahul.sharma@example.in",
+    "phone": "+91 98765 43210",
+    "location": {
+     "city": "बेंगलुरु",
+     "countryCode": "IN"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/rahulsharma"
+     }
+    ],
+    "summary": "जावा और क्लाउड में 5 साल के अनुभव वाला सॉफ्टवेयर इंजीनियर। बड़े पैमाने के बैकएंड सिस्टम बनाने में दक्ष।"
+   },
+   "work": [
+    {
+     "name": "नवभारत टेक प्रा. लि.",
+     "position": "सीनियर सॉफ्टवेयर इंजीनियर",
+     "location": "बेंगलुरु",
+     "startDate": "2021-04",
+     "highlights": [
+      "Spring Boot से 12 माइक्रोसर्विसेज बनाईं, जो रोज़ 20 लाख अनुरोध संभालती हैं।",
+      "AWS पर माइग्रेशन से सर्वर लागत 30% घटाई।"
+     ],
+     "current": true
+    },
+    {
+     "name": "इन्फोसॉल्व सिस्टम्स",
+     "position": "सॉफ्टवेयर इंजीनियर",
+     "location": "पुणे",
+     "startDate": "2019-07",
+     "highlights": [
+      "बैंकिंग ऐप के लिए REST API विकसित कीं।"
+     ],
+     "endDate": "2021-03"
+    }
+   ],
+   "education": [
+    {
+     "institution": "राष्ट्रीय प्रौद्योगिकी संस्थान, त्रिची",
+     "studyType": "बी.टेक",
+     "area": "कंप्यूटर साइंस",
+     "startDate": "2015-07",
+     "endDate": "2019-05"
+    }
+   ],
+   "skills": [
+    {
+     "name": "तकनीकी",
+     "keywords": [
+      "Java",
+      "Spring Boot",
+      "SQL",
+      "REST"
+     ]
+    },
+    {
+     "name": "क्लाउड",
+     "keywords": [
+      "AWS",
+      "Docker",
+      "Kubernetes"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "hi",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "Java AWS Kubernetes Docker Kafka SQL"
+ },
+ "id": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Staf Administrasi",
+    "resumeLanguage": "id",
+    "country": "ID",
+    "countryCode": "ID",
+    "area": "admin",
+    "level": "junior",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Putri Lestari",
+    "headline": "Staf Administrasi",
+    "email": "putri.lestari@contoh.co.id",
+    "phone": "+62 812 3456 7890",
+    "location": {
+     "city": "Jakarta",
+     "countryCode": "ID"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/putrilestari"
+     }
+    ],
+    "summary": "Staf administrasi dengan 3 tahun pengalaman di bidang keuangan dan operasional kantor. Teliti, cepat belajar, dan terbiasa dengan target."
+   },
+   "work": [
+    {
+     "name": "PT Nusantara Jaya",
+     "position": "Staf Administrasi Keuangan",
+     "location": "Jakarta",
+     "startDate": "2022-01",
+     "highlights": [
+      "Mengelola 300 faktur per bulan tanpa keterlambatan pembayaran.",
+      "Membuat laporan bulanan di Excel untuk manajemen."
+     ],
+     "current": true
+    },
+    {
+     "name": "CV Sinar Abadi",
+     "position": "Admin Kantor",
+     "location": "Bekasi",
+     "startDate": "2020-08",
+     "highlights": [
+      "Mengatur arsip dan jadwal rapat direksi."
+     ],
+     "endDate": "2021-12"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Universitas Indonesia",
+     "studyType": "S1",
+     "area": "Akuntansi",
+     "startDate": "2016-08",
+     "endDate": "2020-07"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Administrasi",
+     "keywords": [
+      "Pengarsipan",
+      "Faktur",
+      "Laporan keuangan"
+     ]
+    },
+    {
+     "name": "Aplikasi",
+     "keywords": [
+      "Excel",
+      "Word",
+      "Accurate"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "id",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Excel Word Accurate Faktur SAP"
+ },
+ "vi": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "Nhân viên Kế toán",
+    "resumeLanguage": "vi",
+    "country": "VN",
+    "countryCode": "VN",
+    "area": "admin",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "Nguyễn Thị Lan",
+    "headline": "Nhân viên Kế toán",
+    "email": "nguyen.thi.lan@vidu.vn",
+    "phone": "+84 912 345 678",
+    "location": {
+     "city": "TP. Hồ Chí Minh",
+     "countryCode": "VN"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/nguyenthilan"
+     }
+    ],
+    "summary": "Kế toán viên với 5 năm kinh nghiệm về kế toán tổng hợp, thuế và báo cáo tài chính cho doanh nghiệp sản xuất."
+   },
+   "work": [
+    {
+     "name": "Công ty TNHH Sao Việt",
+     "position": "Kế toán tổng hợp",
+     "location": "TP. Hồ Chí Minh",
+     "startDate": "2021-02",
+     "highlights": [
+      "Lập báo cáo tài chính hằng tháng cho 3 công ty con.",
+      "Rút ngắn thời gian khóa sổ từ 10 xuống 6 ngày."
+     ],
+     "current": true
+    },
+    {
+     "name": "Công ty CP Minh Phát",
+     "position": "Kế toán viên",
+     "location": "Bình Dương",
+     "startDate": "2019-06",
+     "highlights": [
+      "Kê khai thuế GTGT và đối chiếu công nợ."
+     ],
+     "endDate": "2021-01"
+    }
+   ],
+   "education": [
+    {
+     "institution": "Đại học Kinh tế TP. Hồ Chí Minh",
+     "studyType": "Cử nhân",
+     "area": "Kế toán",
+     "startDate": "2015-09",
+     "endDate": "2019-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Chuyên môn",
+     "keywords": [
+      "Kế toán tổng hợp",
+      "Thuế",
+      "IFRS"
+     ]
+    },
+    {
+     "name": "Phần mềm",
+     "keywords": [
+      "MISA",
+      "Excel",
+      "SAP"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "vi",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "MISA Excel SAP IFRS Qlik"
+ },
+ "th": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "ผู้จัดการแผนกต้อนรับ",
+    "resumeLanguage": "th",
+    "country": "TH",
+    "countryCode": "TH",
+    "area": "hospitality",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "สมชาย ใจดี",
+    "headline": "ผู้จัดการแผนกต้อนรับ",
+    "email": "somchai.jaidee@example.co.th",
+    "phone": "+66 81 234 5678",
+    "location": {
+     "city": "กรุงเทพฯ",
+     "countryCode": "TH"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/somchaijaidee"
+     }
+    ],
+    "summary": "ผู้จัดการแผนกต้อนรับที่มีประสบการณ์ในโรงแรมระดับห้าดาว 7 ปี ดูแลทีมและสร้างประสบการณ์ที่ดีให้แขก"
+   },
+   "work": [
+    {
+     "name": "โรงแรมริเวอร์ไซด์ แกรนด์",
+     "position": "ผู้จัดการแผนกต้อนรับ",
+     "location": "กรุงเทพฯ",
+     "startDate": "2020-06",
+     "highlights": [
+      "ดูแลทีมพนักงานต้อนรับ 18 คน",
+      "เพิ่มคะแนนความพึงพอใจของแขกเป็น 4.8/5"
+     ],
+     "current": true
+    },
+    {
+     "name": "ภูเก็ต บีช รีสอร์ท",
+     "position": "หัวหน้าพนักงานต้อนรับ",
+     "location": "ภูเก็ต",
+     "startDate": "2017-03",
+     "highlights": [
+      "ฝึกอบรมพนักงานใหม่ด้านการบริการ"
+     ],
+     "endDate": "2020-05"
+    }
+   ],
+   "education": [
+    {
+     "institution": "มหาวิทยาลัยกรุงเทพ",
+     "studyType": "ปริญญาตรี",
+     "area": "การจัดการการโรงแรม",
+     "startDate": "2012-06",
+     "endDate": "2016-05"
+    }
+   ],
+   "skills": [
+    {
+     "name": "การบริการ",
+     "keywords": [
+      "การต้อนรับ",
+      "การจัดการทีม",
+      "การแก้ปัญหา"
+     ]
+    },
+    {
+     "name": "ระบบ",
+     "keywords": [
+      "Opera PMS",
+      "Excel"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "th",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "Opera PMS Excel Fidelio"
+ },
+ "ja": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "デジタルマーケティング担当",
+    "resumeLanguage": "ja",
+    "country": "JP",
+    "countryCode": "JP",
+    "area": "sales",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "佐藤 美咲",
+    "headline": "デジタルマーケティング担当",
+    "email": "misaki.sato@example.jp",
+    "phone": "090-1234-5678",
+    "location": {
+     "city": "東京都",
+     "countryCode": "JP"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/misakisato"
+     }
+    ],
+    "summary": "EC企業でのデジタルマーケティング経験6年。データ分析にもとづく広告運用とSEOで売上拡大に貢献。"
+   },
+   "work": [
+    {
+     "name": "株式会社さくらコマース",
+     "position": "マーケティングリーダー",
+     "location": "東京都",
+     "startDate": "2020-04",
+     "highlights": [
+      "広告運用の見直しで獲得単価を25%削減。",
+      "SEO施策により自然検索流入を1.8倍に拡大。"
+     ],
+     "current": true
+    },
+    {
+     "name": "株式会社みなとメディア",
+     "position": "マーケティング担当",
+     "location": "横浜市",
+     "startDate": "2017-04",
+     "highlights": [
+      "メールマガジン会員を8万人まで拡大。"
+     ],
+     "endDate": "2020-03"
+    }
+   ],
+   "education": [
+    {
+     "institution": "早稲田大学",
+     "studyType": "学士",
+     "area": "商学部",
+     "startDate": "2013-04",
+     "endDate": "2017-03"
+    }
+   ],
+   "skills": [
+    {
+     "name": "マーケティング",
+     "keywords": [
+      "SEO",
+      "広告運用",
+      "CRM"
+     ]
+    },
+    {
+     "name": "ツール",
+     "keywords": [
+      "Google Analytics",
+      "SQL",
+      "Excel",
+      "Salesforce"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "ja",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "SQL Excel Salesforce SEO Tableau CRM"
+ },
+ "ko": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "백엔드 개발자",
+    "resumeLanguage": "ko",
+    "country": "KR",
+    "countryCode": "KR",
+    "area": "it",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "김민준",
+    "headline": "백엔드 개발자",
+    "email": "minjun.kim@example.kr",
+    "phone": "010-1234-5678",
+    "location": {
+     "city": "서울",
+     "countryCode": "KR"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/minjunkim"
+     }
+    ],
+    "summary": "자바와 스프링 기반 백엔드 개발 경력 6년. 대규모 트래픽 서비스의 설계와 운영 경험."
+   },
+   "work": [
+    {
+     "name": "한빛테크 주식회사",
+     "position": "선임 백엔드 개발자",
+     "location": "서울",
+     "startDate": "2020-03",
+     "highlights": [
+      "일 500만 요청을 처리하는 결제 API 설계 및 개발",
+      "AWS 이전으로 인프라 비용 30% 절감"
+     ],
+     "current": true
+    },
+    {
+     "name": "누리소프트",
+     "position": "백엔드 개발자",
+     "location": "성남",
+     "startDate": "2018-01",
+     "highlights": [
+      "쇼핑몰 주문 시스템 개발 및 운영"
+     ],
+     "endDate": "2020-02"
+    }
+   ],
+   "education": [
+    {
+     "institution": "한양대학교",
+     "studyType": "학사",
+     "area": "컴퓨터공학",
+     "startDate": "2011-03",
+     "endDate": "2017-02"
+    }
+   ],
+   "skills": [
+    {
+     "name": "개발",
+     "keywords": [
+      "Java",
+      "Spring",
+      "MySQL",
+      "Redis"
+     ]
+    },
+    {
+     "name": "인프라",
+     "keywords": [
+      "AWS",
+      "Docker",
+      "Kubernetes"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "ko",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Java Spring MySQL AWS Kubernetes Kafka"
+ },
+ "zh-Hans": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "meta": {
+    "title": "产品经理",
+    "resumeLanguage": "zh-Hans",
+    "country": "CN",
+    "countryCode": "CN",
+    "area": "it",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false
+   },
+   "basics": {
+    "name": "王芳",
+    "headline": "产品经理",
+    "email": "wang.fang@example.cn",
+    "phone": "+86 138 1234 5678",
+    "location": {
+     "city": "上海",
+     "countryCode": "CN"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/wangfang"
+     }
+    ],
+    "summary": "6年互联网产品经验，负责电商与支付产品，从需求分析到上线全流程。"
+   },
+   "work": [
+    {
+     "name": "上海星辰科技有限公司",
+     "position": "高级产品经理",
+     "location": "上海",
+     "startDate": "2020-07",
+     "highlights": [
+      "主导会员体系改版，复购率提升22%。",
+      "带领12人跨部门团队按期上线支付新功能。"
+     ],
+     "current": true
+    },
+    {
+     "name": "杭州云帆网络",
+     "position": "产品经理",
+     "location": "杭州",
+     "startDate": "2018-07",
+     "highlights": [
+      "负责移动端商城需求与原型设计。"
+     ],
+     "endDate": "2020-06"
+    }
+   ],
+   "education": [
+    {
+     "institution": "复旦大学",
+     "studyType": "硕士",
+     "area": "信息管理",
+     "startDate": "2015-09",
+     "endDate": "2018-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "产品",
+     "keywords": [
+      "需求分析",
+      "用户研究",
+      "数据分析"
+     ]
+    },
+    {
+     "name": "工具",
+     "keywords": [
+      "Axure",
+      "Figma",
+      "SQL",
+      "Jira"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "zh-Hans",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "Axure SQL Jira Figma Python"
+ },
+ "en-US": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-mike-us",
+   "meta": {
+    "title": "Sales Manager",
+    "resumeLanguage": "en",
+    "country": "US",
+    "area": "sales",
+    "level": "senior",
+    "template": "executive",
+    "showPhoto": false,
+    "countryCode": "US"
+   },
+   "basics": {
+    "name": "Michael Turner",
+    "headline": "Regional Sales Manager",
+    "email": "michael.turner@example.com",
+    "phone": "+1 (312) 555-0147",
+    "location": {
+     "city": "Chicago",
+     "region": "IL",
+     "countryCode": "US"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://www.linkedin.com/in/michaelturner"
+     }
+    ],
+    "summary": "Regional sales manager with 11 years of B2B experience in industrial equipment. Built and coached teams of up to 14 reps, consistently beating quota and opening new markets in the Midwest."
+   },
+   "personal": {
+    "birthDate": "1987-04-12",
+    "maritalStatus": "married"
+   },
+   "target": {},
+   "work": [
+    {
+     "name": "Northline Industrial Supply",
+     "position": "Regional Sales Manager",
+     "location": "Chicago, IL",
+     "startDate": "2019-03",
+     "current": true,
+     "highlights": [
+      "Grew regional revenue from $18M to $31M in 4 years (+72%).",
+      "Hired and coached 14 account executives; 11 reached President's Club.",
+      "Cut average sales cycle from 94 to 61 days with a new qualification playbook in Salesforce."
+     ]
+    },
+    {
+     "name": "Midwest Tooling Co.",
+     "position": "Senior Account Executive",
+     "location": "Milwaukee, WI",
+     "startDate": "2014-06",
+     "endDate": "2019-02",
+     "highlights": [
+      "Closed the company's largest contract ($4.2M, 3 years) with a Fortune 500 manufacturer.",
+      "Exceeded annual quota 5 years in a row (avg. 128%)."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "University of Illinois Urbana-Champaign",
+     "studyType": "B.S.",
+     "area": "Business Administration",
+     "startDate": "2006-08",
+     "endDate": "2010-05"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Sales",
+     "keywords": [
+      "B2B",
+      "Key accounts",
+      "Negotiation",
+      "Forecasting",
+      "Pipeline management"
+     ]
+    },
+    {
+     "name": "Tools",
+     "keywords": [
+      "Salesforce",
+      "HubSpot",
+      "Excel",
+      "Power BI"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "en",
+     "fluency": "native"
+    },
+    {
+     "language": "es",
+     "fluency": "B2"
+    }
+   ],
+   "certificates": [
+    {
+     "name": "Certified Sales Leader",
+     "issuer": "Sales Management Association",
+     "date": "2021-09"
+    }
+   ]
+  },
+  "vaga": "B2B Salesforce HubSpot Forecasting Negotiation SaaS"
+ },
+ "pt-BR": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-ana-br",
+   "meta": {
+    "title": "Assistente administrativa",
+    "resumeLanguage": "pt-BR",
+    "country": "BR",
+    "area": "admin",
+    "level": "junior",
+    "template": "classic",
+    "showPhoto": false,
+    "countryCode": "BR"
+   },
+   "basics": {
+    "name": "Ana Carolina Souza",
+    "headline": "Assistente Administrativa",
+    "email": "ana.souza@exemplo.com.br",
+    "phone": "(31) 98888-1234",
+    "location": {
+     "city": "Belo Horizonte",
+     "region": "MG",
+     "countryCode": "BR"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/anacsouza"
+     }
+    ],
+    "summary": "Assistente administrativa com 2 anos de experiência em contas a pagar, conciliação bancária e atendimento a fornecedores. Organizada, com domínio de Excel e SAP. Busco crescer na área financeira."
+   },
+   "personal": {
+    "drivingLicense": "B",
+    "maritalStatus": "single"
+   },
+   "target": {
+    "position": "Assistente Administrativo-Financeiro"
+   },
+   "work": [
+    {
+     "name": "Construtora Horizonte Ltda.",
+     "position": "Assistente Administrativa",
+     "location": "Belo Horizonte, MG",
+     "startDate": "2023-02",
+     "current": true,
+     "highlights": [
+      "Processo cerca de 350 notas fiscais por mês no SAP, sem atrasos de pagamento desde 2024.",
+      "Reduzi em 30% o tempo da conciliação bancária com uma planilha automatizada em Excel.",
+      "Atendo 40 fornecedores e organizo os documentos para a auditoria anual."
+     ]
+    },
+    {
+     "name": "Supermercados Bom Preço",
+     "position": "Jovem Aprendiz – Administrativo",
+     "location": "Contagem, MG",
+     "startDate": "2021-03",
+     "endDate": "2022-12",
+     "highlights": [
+      "Controle de estoque do escritório e lançamento de 200 pedidos por mês."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "Centro Universitário UNA",
+     "studyType": "Tecnólogo",
+     "area": "Gestão Financeira",
+     "startDate": "2022-02",
+     "current": true
+    }
+   ],
+   "skills": [
+    {
+     "name": "Sistemas",
+     "keywords": [
+      "Excel avançado",
+      "SAP",
+      "Google Workspace",
+      "Power BI"
+     ]
+    },
+    {
+     "name": "Áreas de atuação",
+     "keywords": [
+      "Contas a pagar",
+      "Conciliação bancária",
+      "Atendimento a fornecedores",
+      "Arquivo e documentação"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "pt",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "A2"
+    }
+   ]
+  },
+  "vaga": "SAP Excel Power BI Google Workspace Oracle"
+ },
+ "pt-PT": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-joao-pt",
+   "meta": {
+    "title": "Desenvolvedor — Lisboa",
+    "resumeLanguage": "pt-PT",
+    "country": "PT",
+    "area": "it",
+    "level": "mid",
+    "template": "modern",
+    "showPhoto": false,
+    "countryCode": "PT"
+   },
+   "basics": {
+    "name": "João Pedro Almeida",
+    "headline": "Programador Full Stack",
+    "email": "joao.almeida@exemplo.pt",
+    "phone": "+351 912 345 678",
+    "location": {
+     "city": "Lisboa",
+     "countryCode": "PT"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/joaopalmeida"
+     },
+     {
+      "network": "GitHub",
+      "url": "https://github.com/joaopalmeida"
+     }
+    ],
+    "summary": "Programador full stack com 5 anos de experiência em Node.js, React e PostgreSQL, em equipas ágeis de fintech e retalho. Mudei-me para Lisboa em 2025 e procuro uma posição presencial ou híbrida."
+   },
+   "personal": {
+    "nationality": "Brasileira",
+    "taxId": "123 456 789",
+    "workAuthorization": "Autorização de residência válida"
+   },
+   "target": {},
+   "work": [
+    {
+     "name": "PagaFácil Fintech",
+     "position": "Programador Full Stack",
+     "location": "São Paulo (remoto)",
+     "startDate": "2021-05",
+     "endDate": "2025-08",
+     "highlights": [
+      "Desenvolvi a nova área de cliente em React, usada por 1,2 milhões de utilizadores.",
+      "Reduzi em 45% o tempo de resposta da API de pagamentos com cache em Redis."
+     ]
+    },
+    {
+     "name": "Loja Online Brasil",
+     "position": "Programador Júnior",
+     "location": "Campinas",
+     "startDate": "2020-02",
+     "endDate": "2021-04",
+     "highlights": [
+      "Integrei 3 meios de pagamento no checkout em Node.js."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "Universidade Estadual de Campinas",
+     "studyType": "Licenciatura",
+     "area": "Engenharia Informática",
+     "startDate": "2016-02",
+     "endDate": "2020-12"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Linguagens",
+     "keywords": [
+      "TypeScript",
+      "JavaScript",
+      "SQL",
+      "Python"
+     ]
+    },
+    {
+     "name": "Frameworks",
+     "keywords": [
+      "React",
+      "Node.js",
+      "Next.js",
+      "NestJS"
+     ]
+    },
+    {
+     "name": "Cloud e DevOps",
+     "keywords": [
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "Redis",
+      "CI/CD"
+     ]
+    }
+   ],
+   "projects": [
+    {
+     "name": "Gestor de despesas open source",
+     "url": "https://github.com/joaopalmeida/despesas",
+     "keywords": [
+      "React Native",
+      "SQLite"
+     ],
+     "description": "App com 4 mil downloads na Play Store."
+    }
+   ],
+   "languages": [
+    {
+     "language": "pt",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    },
+    {
+     "language": "es",
+     "fluency": "B1"
+    }
+   ]
+  },
+  "vaga": "TypeScript React SQL Python AWS Docker Kubernetes"
+ },
+ "de": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-lukas-de",
+   "meta": {
+    "title": "Maschinenbau",
+    "resumeLanguage": "de",
+    "country": "DACH",
+    "area": "engineering",
+    "level": "mid",
+    "template": "tabular",
+    "showPhoto": false,
+    "countryCode": "DE"
+   },
+   "basics": {
+    "name": "Lukas Hoffmann",
+    "headline": "Maschinenbauingenieur (M.Sc.)",
+    "email": "lukas.hoffmann@beispiel.de",
+    "phone": "+49 151 2345 6789",
+    "location": {
+     "city": "Stuttgart",
+     "countryCode": "DE"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/lukashoffmann"
+     }
+    ],
+    "summary": "Maschinenbauingenieur mit 6 Jahren Erfahrung in Konstruktion und Prozessoptimierung in der Automobilzulieferindustrie. Schwerpunkt Lean Production und SolidWorks."
+   },
+   "personal": {
+    "birthDate": "1993-07-21",
+    "nationality": "deutsch",
+    "drivingLicense": "Klasse B"
+   },
+   "target": {},
+   "work": [
+    {
+     "name": "Kraemer Automotive GmbH",
+     "position": "Konstruktionsingenieur",
+     "location": "Stuttgart",
+     "startDate": "2021-01",
+     "current": true,
+     "highlights": [
+      "Konstruktion von 25 Spannvorrichtungen in SolidWorks, Rüstzeit um 35 % gesenkt.",
+      "Leitung eines Lean-Projekts mit 8 Mitarbeitenden, Ausschuss um 18 % reduziert."
+     ]
+    },
+    {
+     "name": "Bauer Maschinenbau AG",
+     "position": "Projektingenieur",
+     "location": "Esslingen",
+     "startDate": "2018-10",
+     "endDate": "2020-06",
+     "highlights": [
+      "Inbetriebnahme von 4 Montagelinien in Deutschland und Polen."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "Universität Stuttgart",
+     "studyType": "M.Sc.",
+     "area": "Maschinenbau",
+     "startDate": "2016-10",
+     "endDate": "2018-09",
+     "score": "Note 1,7"
+    },
+    {
+     "institution": "Hochschule Esslingen",
+     "studyType": "B.Eng.",
+     "area": "Maschinenbau",
+     "startDate": "2013-10",
+     "endDate": "2016-09"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Werkzeuge",
+     "keywords": [
+      "SolidWorks",
+      "AutoCAD",
+      "SAP PP",
+      "MS Project"
+     ]
+    },
+    {
+     "name": "Methoden",
+     "keywords": [
+      "Lean",
+      "Six Sigma",
+      "FMEA",
+      "ISO 9001"
+     ]
+    }
+   ],
+   "certificates": [
+    {
+     "name": "Lean Six Sigma Green Belt",
+     "issuer": "TÜV SÜD",
+     "date": "2022-05"
+    }
+   ],
+   "languages": [
+    {
+     "language": "de",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    },
+    {
+     "language": "pl",
+     "fluency": "A2"
+    }
+   ]
+  },
+  "vaga": "SolidWorks AutoCAD SAP Lean FMEA CATIA"
+ },
+ "ru": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-dmitri-ru",
+   "meta": {
+    "title": "Backend",
+    "resumeLanguage": "ru",
+    "country": "RU",
+    "area": "it",
+    "level": "mid",
+    "template": "tabular",
+    "showPhoto": false,
+    "countryCode": "RU"
+   },
+   "basics": {
+    "name": "Дмитрий Иванов",
+    "headline": "Backend-разработчик (Go, Kotlin)",
+    "email": "dmitry.ivanov@example.ru",
+    "phone": "+7 916 123-45-67",
+    "location": {
+     "city": "Москва",
+     "countryCode": "RU"
+    },
+    "profiles": [
+     {
+      "network": "GitHub",
+      "url": "https://github.com/divanov"
+     }
+    ],
+    "summary": "Backend-разработчик с опытом 5 лет в высоконагруженных сервисах для e-commerce. Проектирую микросервисы на Go и Kotlin, работаю с PostgreSQL и Kafka."
+   },
+   "personal": {
+    "nationality": "Россия",
+    "birthDate": "1995-02-10"
+   },
+   "target": {
+    "position": "Senior Backend-разработчик",
+    "salary": "от 350 000 ₽",
+    "relocate": false,
+    "travel": true,
+    "remote": true
+   },
+   "work": [
+    {
+     "name": "ООО «Маркет Плюс»",
+     "position": "Backend-разработчик",
+     "location": "Москва",
+     "startDate": "2021-09",
+     "current": true,
+     "highlights": [
+      "Перевёл сервис заказов с монолита на 6 микросервисов на Go, время ответа снизилось на 40%.",
+      "Внедрил Kafka для обработки 2 млн событий в сутки."
+     ]
+    },
+    {
+     "name": "АО «ТехСофт»",
+     "position": "Junior Java-разработчик",
+     "location": "Москва",
+     "startDate": "2020-01",
+     "endDate": "2021-08",
+     "highlights": [
+      "Разработал REST API для CRM на Spring Boot, 15 эндпоинтов."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "МГТУ им. Н. Э. Баумана",
+     "studyType": "Бакалавр",
+     "area": "Программная инженерия",
+     "startDate": "2015-09",
+     "endDate": "2019-07"
+    }
+   ],
+   "skills": [
+    {
+     "name": "",
+     "keywords": [
+      "Go",
+      "Kotlin",
+      "Java",
+      "PostgreSQL",
+      "Kafka",
+      "Docker",
+      "Kubernetes",
+      "gRPC",
+      "Redis",
+      "Linux"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "ru",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "B2"
+    }
+   ]
+  },
+  "vaga": "Go Kotlin PostgreSQL Kafka Kubernetes Docker Terraform"
+ },
+ "ar": {
+  "resume": {
+   "schemaVersion": "1.0",
+   "id": "sample-omar-eg-ar",
+   "meta": {
+    "title": "Android Developer",
+    "resumeLanguage": "ar",
+    "country": "EG",
+    "area": "it",
+    "level": "mid",
+    "template": "classic",
+    "showPhoto": false,
+    "countryCode": "EG"
+   },
+   "basics": {
+    "name": "عمر حسن",
+    "headline": "مطور تطبيقات أندرويد (Kotlin)",
+    "email": "omar.hassan@example.com",
+    "phone": "+20 100 123 4567",
+    "location": {
+     "city": "Cairo",
+     "countryCode": "EG"
+    },
+    "profiles": [
+     {
+      "network": "LinkedIn",
+      "url": "https://linkedin.com/in/omarhassan"
+     },
+     {
+      "network": "GitHub",
+      "url": "https://github.com/omarhassan"
+     }
+    ],
+    "summary": "مطور أندرويد بخبرة 4 سنوات في بناء تطبيقات الدفع والتوصيل باستخدام Kotlin و Jetpack Compose، يستخدمها أكثر من مليوني شخص في مصر والخليج."
+   },
+   "personal": {
+    "nationality": "مصري",
+    "militaryStatus": "completed",
+    "maritalStatus": "single",
+    "birthDate": "1997-11-03"
+   },
+   "target": {},
+   "work": [
+    {
+     "name": "Fawry",
+     "position": "Android Developer",
+     "location": "Cairo",
+     "startDate": "2022-03",
+     "current": true,
+     "highlights": [
+      "Rebuilt the bill-payment flow in Jetpack Compose, raising conversion by 12%.",
+      "Reduced app crashes by 60% with Crashlytics monitoring and better offline handling."
+     ]
+    },
+    {
+     "name": "Breadfast",
+     "position": "Junior Android Developer",
+     "location": "Cairo",
+     "startDate": "2021-01",
+     "endDate": "2022-02",
+     "highlights": [
+      "Delivered live order tracking with Google Maps for 300k monthly users."
+     ]
+    }
+   ],
+   "education": [
+    {
+     "institution": "Cairo University",
+     "studyType": "B.Sc.",
+     "area": "Computer Science",
+     "startDate": "2015-09",
+     "endDate": "2019-06"
+    }
+   ],
+   "skills": [
+    {
+     "name": "Programming languages",
+     "keywords": [
+      "Kotlin",
+      "Java",
+      "SQL"
+     ]
+    },
+    {
+     "name": "Android",
+     "keywords": [
+      "Jetpack Compose",
+      "Coroutines",
+      "Hilt",
+      "Room",
+      "Retrofit",
+      "Firebase"
+     ]
+    }
+   ],
+   "languages": [
+    {
+     "language": "ar",
+     "fluency": "native"
+    },
+    {
+     "language": "en",
+     "fluency": "C1"
+    }
+   ]
+  },
+  "vaga": "Kotlin Java Coroutines Firebase Swift"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0", "id": "sample-dmitri-ru",
+  "meta": { "title": "Backend", "resumeLanguage": "ru", "country": "RU", "area": "it", "level": "mid", "template": "tabular", "showPhoto": false },
+  "basics": {
+    "name": "Дмитрий Иванов", "headline": "Backend-разработчик (Go, Kotlin)", "email": "dmitry.ivanov@example.ru", "phone": "+7 916 123-45-67",
+    "location": { "city": "Москва", "countryCode": "RU" },
+    "profiles": [{ "network": "GitHub", "url": "https://github.com/divanov" }],
+    "summary": "Backend-разработчик с опытом 5 лет в высоконагруженных сервисах для e-commerce. Проектирую микросервисы на Go и Kotlin, работаю с PostgreSQL и Kafka."
+  },
+  "personal": { "nationality": "Россия", "birthDate": "1995-02-10" },
+  "target": { "position": "Senior Backend-разработчик", "salary": "от 350 000 ₽", "relocate": false, "travel": true, "remote": true },
+  "work": [
+    { "name": "ООО «Маркет Плюс»", "position": "Backend-разработчик", "location": "Москва", "startDate": "2021-09", "current": true,
+      "highlights": ["Перевёл сервис заказов с монолита на 6 микросервисов на Go, время ответа снизилось на 40%.", "Внедрил Kafka для обработки 2 млн событий в сутки."] },
+    { "name": "АО «ТехСофт»", "position": "Junior Java-разработчик", "location": "Москва", "startDate": "2020-01", "endDate": "2021-08",
+      "highlights": ["Разработал REST API для CRM на Spring Boot, 15 эндпоинтов."] }
+  ],
+  "education": [{ "institution": "МГТУ им. Н. Э. Баумана", "studyType": "Бакалавр", "area": "Программная инженерия", "startDate": "2015-09", "endDate": "2019-07" }],
+  "skills": [{ "name": "", "keywords": ["Go", "Kotlin", "Java", "PostgreSQL", "Kafka", "Docker", "Kubernetes", "gRPC", "Redis", "Linux"] }],
+  "languages": [{ "language": "ru", "fluency": "native" }, { "language": "en", "fluency": "B2" }]
+}

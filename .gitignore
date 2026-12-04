@@ -1,33 +1,41 @@
 .DS_Store
-.thumbs.db
-node_modules
+node_modules/
+*.log
+.idea/
+.vscode/
+.kotlin/
 
-# Quasar core related directories
-.quasar
-/dist
+# Android
+apps/android/.gradle/
+apps/android/build/
+apps/android/**/build/
+apps/android/local.properties
+apps/android/app/release/
+*.jks
+*.keystore
 
-# Cordova related directories and files
-/src-cordova/node_modules
-/src-cordova/platforms
-/src-cordova/plugins
-/src-cordova/www
+# iOS (o .xcodeproj é gerado pelo XcodeGen no Xcode Cloud)
+apps/ios/*.xcodeproj/xcuserdata/
+apps/ios/build/
+apps/ios/Config/Gerado.xcconfig
+DerivedData/
 
-# Capacitor related directories and files
-/src-capacitor/www
-/src-capacitor/node_modules
+# Credenciais (ver docs/CREDENCIAIS.md)
+.env
+pc-api.json
+asc-api.json
+credentials/
 
-# BEX related directories and files
-/src-bex/www
-/src-bex/js/core
+# Saídas locais
+tools/render-gate/saida/
+fastlane/report.xml
+fastlane/README.md
 
-# Log files
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Firebase (fora do Git; ver docs/CREDENCIAIS.md)
+google-services.json
+GoogleService-Info.plist
 
-# Editor directories and files
-.idea
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
+# Artes de loja: regeneradas por tools/loja/artes.mjs a partir de store/screenshots/brutas
+store/screenshots/.tmp/
+fastlane/metadata/android/*/images/
+__pycache__/

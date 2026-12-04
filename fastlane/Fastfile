@@ -1,0 +1,101 @@
+# Lojas do Currículo. Textos: store/textos → node tools/loja/gerar.mjs → fastlane/metadata.
+# Imagens: node tools/loja/artes.mjs → fastlane/metadata/{android,ios}/…/images e screenshots.
+#
+#   bundle exec fastlane android textos      só textos do Google Play (todos os idiomas)
+#   bundle exec fastlane android ficha       textos + capturas (todos os idiomas)
+#   bundle exec fastlane android imagens     ícone, destaque e capturas do Google Play
+#   bundle exec fastlane android publicar    envia o AAB (track: interno por padrão)
+#   bundle exec fastlane ios textos          só textos da versão editável na App Store (não envia para revisão)
+#   bundle exec fastlane ios imagens         capturas da App Store (substitui as atuais)
+#
+# Tudo aqui publica para fora: rode só depois de conferir o que vai subir.
+require 'json'
+
+RAIZ = File.expand_path('..', __dir__)
+CONFIG = JSON.parse(File.read(File.join(RAIZ, 'config/app.json')))
+
+def gerar_textos!
+  sh('node', File.join(RAIZ, 'tools/loja/gerar.mjs'))
+end
+
+def chave_play
+  chave = ENV['GOOGLE_PLAY_JSON_KEY'] || File.join(RAIZ, 'pc-api.json')
+  UI.user_error!('Configure GOOGLE_PLAY_JSON_KEY ou pc-api.json na raiz') unless File.file?(chave)
+  chave
+end
+
+def chave_app_store
+  caminho = ENV['ASC_API_JSON'] || File.join(RAIZ, 'asc-api.json')
+  return { api_key_path: caminho } if File.file?(caminho)
+  { api_key: app_store_connect_api_key(
+    key_id: ENV.fetch('ASC_KEY_ID'), issuer_id: ENV.fetch('ASC_ISSUER_ID'),
+    key_content: ENV.fetch('ASC_KEY_CONTENT'), is_key_content_base64: false
+  ) }
+end
+
+platform :android do
+  def play(opcoes)
+    upload_to_play_store(
+      package_name: CONFIG.dig('android', 'applicationId'), json_key: chave_play,
+      metadata_path: File.join(RAIZ, 'fastlane/metadata/android'),
+      skip_upload_apk: true, skip_upload_aab: true, skip_upload_changelogs: true,
+      skip_upload_metadata: true, skip_upload_images: true, skip_upload_screenshots: true,
+      **opcoes
+    )
+  end
+
+  desc 'Textos do Google Play em todos os idiomas'
+  lane :textos do
+    gerar_textos!
+    play(skip_upload_metadata: false)
+  end
+
+  desc 'Textos e capturas de tela de todos os idiomas, numa edição só (sem ícone nem imagem de destaque)'
+  lane :ficha do
+    gerar_textos!
+    play(skip_upload_metadata: false, skip_upload_screenshots: false, sync_image_upload: true)
+  end
+
+  desc 'Ícone, imagem de destaque e capturas do Google Play'
+  lane :imagens do
+    play(skip_upload_images: false, skip_upload_screenshots: false, sync_image_upload: true)
+  end
+
+  desc 'Envia o AAB de release (track: internal; use track:production depois de testar)'
+  lane :publicar do |o|
+    aab = File.join(RAIZ, 'apps/android/app/build/outputs/bundle/release/app-release.aab')
+    UI.user_error!("Gere o AAB antes: #{aab}") unless File.file?(aab)
+    upload_to_play_store(
+      package_name: CONFIG.dig('android', 'applicationId'), json_key: chave_play,
+      track: o[:track] || 'internal', aab: aab,
+      mapping: File.join(RAIZ, 'apps/android/app/build/outputs/mapping/release/mapping.txt'),
+      skip_upload_apk: true, skip_upload_metadata: true, skip_upload_images: true, skip_upload_screenshots: true,
+      release_status: o[:status] || 'completed'
+    )
+  end
+end
+
+platform :ios do
+  def app_store(opcoes)
+    upload_to_app_store(
+      **chave_app_store, app_identifier: CONFIG.dig('ios', 'bundleId'),
+      metadata_path: File.join(RAIZ, 'fastlane/metadata/ios'),
+      screenshots_path: File.join(RAIZ, 'fastlane/screenshots/ios'),
+      skip_binary_upload: true, skip_metadata: true, skip_screenshots: true,
+      skip_app_version_update: true, submit_for_review: false, automatic_release: false,
+      force: true, run_precheck_before_submit: false, precheck_include_in_app_purchases: false,
+      **opcoes
+    )
+  end
+
+  desc 'Textos da versão editável na App Store (sem enviar para revisão)'
+  lane :textos do
+    gerar_textos!
+    app_store(skip_metadata: false)
+  end
+
+  desc 'Capturas da App Store (substitui as atuais)'
+  lane :imagens do
+    app_store(skip_screenshots: false, overwrite_screenshots: true)
+  end
+end

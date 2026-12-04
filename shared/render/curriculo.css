@@ -1,0 +1,106 @@
+/*
+ * Modelos de currículo. Regras de ATS (docs/PLANO-REVIVAL.md, 1.1): uma coluna de leitura, texto real,
+ * títulos convencionais, sem tabelas, ícones, caixas de texto nem cabeçalho/rodapé do documento.
+ * Propriedades lógicas (inline-start/end) para o árabe (dir="rtl") sair espelhado sem CSS próprio.
+ * Variáveis definidas pelo curriculo.js: --largura (página sem margens), --margem, --acento.
+ */
+:root {
+  --acento: #1f4e79;
+  --texto: #1a1a1a;
+  --suave: #555;
+  --linha: #c9c9c9;
+  --margem: 16mm;
+  --largura: 178mm;
+  --corpo: 10.5pt;
+  --fonte: -apple-system, "Helvetica Neue", Roboto, Arial, "Noto Sans", "Noto Sans Arabic", "Geeza Pro", "Noto Sans Devanagari", "Noto Sans Thai", "PingFang SC", "Noto Sans CJK SC", "Hiragino Sans", "Apple SD Gothic Neo", sans-serif;
+  --serifa: Georgia, "Noto Serif", "Times New Roman", serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; }
+body { color: var(--texto); font-family: var(--fonte); font-size: var(--corpo); line-height: 1.38; -webkit-text-size-adjust: 100%; }
+
+/* --- Folha: na prévia, papel com margens reais e escala para caber na tela; na impressão, a margem é do @page --- */
+.folha { width: var(--largura); margin: 0 auto; }
+body.previa { background: #e9e9ee; }
+/* Sem isto o Chrome Android alarga a viewport de layout até a largura real da folha e a escala da prévia não acontece. */
+html.previa, html.previa body { overflow-x: hidden; }
+body.previa .folha {
+  width: calc(var(--largura) + 2 * var(--margem));
+  min-height: var(--altura, 297mm);
+  padding: var(--margem);
+  background: #fff;
+  box-shadow: 0 1px 6px rgba(0,0,0,.18);
+  transform-origin: top left;
+  margin: 0;
+}
+#quebras { position: absolute; inset: 0 auto auto 0; pointer-events: none; }
+.quebra { position: absolute; left: 0; border-top: 1px dashed #d33; width: 100%; }
+.quebra span { position: absolute; inset-inline-end: 4px; top: 2px; font: 9px/1 var(--fonte); color: #d33; }
+@media print {
+  body.previa { background: #fff; }
+  body.previa .folha { width: auto; min-height: 0; padding: 0; box-shadow: none; transform: none !important; }
+  #quebras { display: none; }
+}
+
+/* --- Elementos comuns --- */
+h1, h2, h3, p, ul { margin: 0; }
+a { color: inherit; text-decoration: none; }
+.titulo-doc { text-align: center; font-size: 9.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--suave); margin-bottom: 3mm; }
+.cabecalho { display: flex; gap: 6mm; align-items: flex-start; margin-bottom: 4mm; }
+.cabecalho .ident { flex: 1; min-width: 0; }
+.nome { font-size: 22pt; line-height: 1.1; font-weight: 700; }
+.chamada { font-size: 12pt; color: var(--suave); margin-top: 1.2mm; }
+.contato { margin-top: 2mm; color: var(--suave); font-size: 9.5pt; overflow-wrap: anywhere; }
+.foto { width: 30mm; height: 38mm; object-fit: cover; border-radius: 1.5mm; flex: none; }
+
+.secao { margin-top: 4.5mm; }
+.secao > h2 {
+  font-size: 11pt; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+  border-bottom: .6pt solid var(--linha); padding-bottom: .8mm; margin-bottom: 2mm;
+  break-after: avoid; page-break-after: avoid;
+}
+.item { margin-top: 2.6mm; break-inside: avoid; page-break-inside: avoid; }
+.item:first-of-type { margin-top: 0; }
+.item > .datas-col { display: none; }
+.linha1 { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+.linha1 .principal { font-weight: 700; }
+.linha1 .datas { white-space: nowrap; color: var(--suave); font-size: 9.5pt; }
+.sub { color: var(--suave); }
+.resumo { text-align: start; }
+ul.marcadores { padding-inline-start: 4.5mm; margin-top: 1mm; }
+ul.marcadores li { margin-top: .6mm; }
+.rotulada { margin-top: 1mm; }
+.rotulada b { font-weight: 600; }
+.clausula { margin-top: 8mm; font-size: 7.5pt; color: var(--suave); }
+.assinatura { margin-top: 10mm; break-inside: avoid; }
+.assinatura .traco { margin-top: 10mm; width: 60mm; border-top: .6pt solid var(--texto); padding-top: 1mm; }
+
+/* --- Moderno: cor de destaque nos títulos --- */
+.t-modern .nome { color: var(--acento); }
+.t-modern .secao > h2 { color: var(--acento); border-bottom: 1.2pt solid var(--acento); text-transform: none; letter-spacing: 0; font-size: 12pt; }
+.t-modern .linha1 .principal { color: var(--texto); }
+
+/* --- Compacto: júnior / 1 página --- */
+.t-compact { --corpo: 9.6pt; line-height: 1.3; }
+.t-compact .nome { font-size: 18pt; }
+.t-compact .secao { margin-top: 3.2mm; }
+.t-compact .item { margin-top: 1.8mm; }
+
+/* --- Tabular (DACH, Rússia): datas à esquerda no mesmo fluxo de texto (grid, não tabela) --- */
+.t-tabular .item { display: grid; grid-template-columns: 34mm 1fr; column-gap: 4mm; }
+.t-tabular .item > .datas-col { display: block; color: var(--suave); font-size: 9.5pt; padding-top: .3mm; }
+.t-tabular .linha1 .datas { display: none; }
+.t-tabular .secao > h2 { text-transform: none; letter-spacing: 0; font-size: 12.5pt; border-bottom-width: 1pt; }
+/* Linhas "rótulo: valor" ficam corridas também aqui: em coluna estreita o rótulo quebrava e o ATS lia pedaços. */
+.t-tabular .rotulada b { font-weight: 600; }
+
+/* --- Executivo: sênior, títulos com serifa --- */
+.t-executive .nome { font-family: var(--serifa); font-size: 24pt; font-weight: 700; letter-spacing: .01em; }
+.t-executive .cabecalho { border-bottom: 1.6pt solid var(--texto); padding-bottom: 3mm; }
+.t-executive .secao > h2 { font-family: var(--serifa); text-transform: none; letter-spacing: 0; font-size: 13pt; border-bottom: none; }
+.t-executive .resumo { font-size: 11pt; }
+
+/* --- Direita para a esquerda --- */
+[dir="rtl"] body { letter-spacing: 0; }
+[dir="rtl"] .secao > h2 { letter-spacing: 0; text-transform: none; }

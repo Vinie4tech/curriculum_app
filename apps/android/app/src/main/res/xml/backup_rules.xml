@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Currículos (files/curriculos) e preferências vão para o backup do Google; o cache do PDF não. -->
+<full-backup-content>
+    <include domain="file" path="curriculos/" />
+    <include domain="file" path="datastore/" />
+</full-backup-content>

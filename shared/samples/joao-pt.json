@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0", "id": "sample-joao-pt",
+  "meta": { "title": "Desenvolvedor — Lisboa", "resumeLanguage": "pt-PT", "country": "PT", "area": "it", "level": "mid", "template": "modern", "showPhoto": false },
+  "basics": {
+    "name": "João Pedro Almeida", "headline": "Programador Full Stack", "email": "joao.almeida@exemplo.pt", "phone": "+351 912 345 678",
+    "location": { "city": "Lisboa", "countryCode": "PT" },
+    "profiles": [{ "network": "LinkedIn", "url": "https://linkedin.com/in/joaopalmeida" }, { "network": "GitHub", "url": "https://github.com/joaopalmeida" }],
+    "summary": "Programador full stack com 5 anos de experiência em Node.js, React e PostgreSQL, em equipas ágeis de fintech e retalho. Mudei-me para Lisboa em 2025 e procuro uma posição presencial ou híbrida."
+  },
+  "personal": { "nationality": "Brasileira", "taxId": "123 456 789", "workAuthorization": "Autorização de residência válida" },
+  "target": {},
+  "work": [
+    { "name": "PagaFácil Fintech", "position": "Programador Full Stack", "location": "São Paulo (remoto)", "startDate": "2021-05", "endDate": "2025-08",
+      "highlights": ["Desenvolvi a nova área de cliente em React, usada por 1,2 milhões de utilizadores.", "Reduzi em 45% o tempo de resposta da API de pagamentos com cache em Redis."] },
+    { "name": "Loja Online Brasil", "position": "Programador Júnior", "location": "Campinas", "startDate": "2020-02", "endDate": "2021-04",
+      "highlights": ["Integrei 3 meios de pagamento no checkout em Node.js."] }
+  ],
+  "education": [{ "institution": "Universidade Estadual de Campinas", "studyType": "Licenciatura", "area": "Engenharia Informática", "startDate": "2016-02", "endDate": "2020-12" }],
+  "skills": [
+    { "name": "Linguagens", "keywords": ["TypeScript", "JavaScript", "SQL", "Python"] },
+    { "name": "Frameworks", "keywords": ["React", "Node.js", "Next.js", "NestJS"] },
+    { "name": "Cloud e DevOps", "keywords": ["AWS", "Docker", "PostgreSQL", "Redis", "CI/CD"] }
+  ],
+  "projects": [{ "name": "Gestor de despesas open source", "url": "https://github.com/joaopalmeida/despesas", "keywords": ["React Native", "SQLite"], "description": "App com 4 mil downloads na Play Store." }],
+  "languages": [{ "language": "pt", "fluency": "native" }, { "language": "en", "fluency": "C1" }, { "language": "es", "fluency": "B1" }]
+}
