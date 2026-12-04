@@ -14,8 +14,9 @@ apps/android/app/release/
 *.jks
 *.keystore
 
-# iOS (o .xcodeproj é gerado pelo XcodeGen no Xcode Cloud)
+# iOS: o .xcodeproj é gerado do project.yml (XcodeGen) e versionado para o Xcode Cloud; o estado local do Xcode, não
 apps/ios/*.xcodeproj/xcuserdata/
+apps/ios/*.xcodeproj/project.xcworkspace/xcuserdata/
 apps/ios/build/
 apps/ios/Config/Gerado.xcconfig
 DerivedData/
@@ -39,3 +40,5 @@ GoogleService-Info.plist
 store/screenshots/.tmp/
 fastlane/metadata/android/*/images/
 __pycache__/
+apps/ios/CurriculoKit/.swiftpm/
+apps/ios/CurriculoKit/.build/

@@ -44,6 +44,9 @@ targets:
   Curriculo:
     type: application
     platform: iOS
+    # Scheme compartilhado (xcshareddata): o Xcode Cloud só enxerga schemes compartilhados.
+    scheme:
+      gatherCoverageData: false
     sources:
       - path: Curriculo
       # A base única inteira (perfis, presets, editor, i18n e o motor HTML/JS), como pasta no bundle.
@@ -51,10 +54,6 @@ targets:
         name: shared
         type: folder
         buildPhase: resources
-      # Fora do Git (docs/CREDENCIAIS.md). Sem ele o app roda sem Firebase.
-      - path: Config/GoogleService-Info.plist
-        buildPhase: resources
-        optional: true
     dependencies:
       - package: CurriculoKit
       - package: GoogleMobileAds
@@ -87,6 +86,18 @@ targets:
         Debug:
           SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
     postBuildScripts:
+      # GoogleService-Info.plist fica fora do Git (no Xcode Cloud vem de GOOGLE_SERVICE_INFO_PLIST_B64). Copiado por script,
+      # e não como recurso, para o build não quebrar sem ele: o app só pula o Firebase (Metricas.swift).
+      - name: Firebase plist
+        basedOnDependencyAnalysis: false
+        shell: /bin/sh
+        script: |
+          plist="${SRCROOT}/Config/GoogleService-Info.plist"
+          if [ -f "$plist" ]; then
+            cp "$plist" "${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleService-Info.plist"
+          elif [ "${CONFIGURATION}" = "Release" ]; then
+            echo "warning: Config/GoogleService-Info.plist ausente: build sem Firebase (Analytics e Crashlytics desligados)"
+          fi
       # dSYM para o Crashlytics só no archive de Release e só com o plist do Firebase.
       - name: Crashlytics dSYM
         basedOnDependencyAnalysis: false
