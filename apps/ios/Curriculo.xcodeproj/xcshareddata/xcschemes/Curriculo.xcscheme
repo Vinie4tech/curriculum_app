@@ -40,6 +40,17 @@
          </BuildableReference>
       </MacroExpansion>
       <Testables>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "62AFF6C8F7CBF995848E1982"
+               BuildableName = "CurriculoUITests.xctest"
+               BlueprintName = "CurriculoUITests"
+               ReferencedContainer = "container:Curriculo.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
       <CommandLineArguments>
       </CommandLineArguments>

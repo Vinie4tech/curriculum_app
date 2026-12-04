@@ -15,6 +15,7 @@ struct PreviaTela: View {
     @State private var margem = 16.0
     @State private var ats: ResultadoAts?
     @State private var vaga = ""
+    @FocusState private var digitandoVaga: Bool
     @State private var resultadoVaga: ResultadoVaga?
     @State private var ocupado = false
     @State private var arquivo: URL?
@@ -161,9 +162,11 @@ struct PreviaTela: View {
             }
             Section {
                 Text(textos.t("ats.job.hint")).font(.footnote).foregroundStyle(.secondary)
-                TextField("", text: $vaga, axis: .vertical).lineLimit(5...12)
+                TextField("", text: $vaga, axis: .vertical).lineLimit(5...12).focused($digitandoVaga)
+                    .autocorrectionDisabled().textInputAutocapitalization(.never)
                 Button(textos.t("ats.job.compare")) {
                     guard let c = curriculo else { return }
+                    digitandoVaga = false  // o teclado sai e o resultado aparece logo abaixo
                     Task {
                         let r = ResultadoVaga(await motor.chamar("compararVaga", motor.payload(c, textosApp: textos, previa: true, vaga: vaga)))
                         resultadoVaga = r

@@ -1,5 +1,7 @@
 # Lojas do Currículo. Textos: store/textos → node tools/loja/gerar.mjs → fastlane/metadata.
-# Imagens: node tools/loja/artes.mjs → fastlane/metadata/{android,ios}/…/images e screenshots.
+# Imagens do Google Play: python3 store/screenshots/capturar.py → node tools/loja/artes.mjs → fastlane/metadata/android/…/images.
+# Imagens da App Store: node tools/loja/capturas-ios.mjs → node tools/loja/artes-ios.mjs → fastlane/screenshots/ios
+#   (a arte de header/busca sai em fastlane/screenshots/header-ios e é enviada à mão no App Store Connect).
 #
 #   bundle exec fastlane android textos      só textos do Google Play (todos os idiomas)
 #   bundle exec fastlane android ficha       textos + capturas (todos os idiomas)
@@ -94,7 +96,7 @@ platform :ios do
     app_store(skip_metadata: false)
   end
 
-  desc 'Capturas da App Store (substitui as atuais)'
+  desc 'Capturas da App Store: iPhone 6,9" e iPad 13" de todos os idiomas (substitui as atuais)'
   lane :imagens do
     app_store(skip_screenshots: false, overwrite_screenshots: true)
   end

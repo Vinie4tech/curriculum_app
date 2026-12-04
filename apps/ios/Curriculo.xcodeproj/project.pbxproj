@@ -17,6 +17,7 @@
 		45C76D1359FC3D631BB176D0 /* CurriculoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 43EED05B5FDBDE3CB4C4C79D /* CurriculoKit */; };
 		4DB8BAF5D640919E04927EF7 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = E8EF2C553A615404D638A460 /* InfoPlist.strings */; };
 		4ED1770CFCB537399A62F9C5 /* PreviaTela.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A829EDD840137895C7BFCB7 /* PreviaTela.swift */; };
+		5DF644369316116F644D6B03 /* LojaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E62371790300EB0CE83200 /* LojaTests.swift */; };
 		6A52A93C8A18EF0FD82F1ACE /* ConfigApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DAFD38DC65467343339F7B3 /* ConfigApp.swift */; };
 		82D7B02DBAA057ED554D6F7A /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = 0E9993BF737A545521C0A4D2 /* FirebaseCrashlytics */; };
 		84C7470407A157F852FCDE10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B145379EC31D1A498A3C64CC /* Assets.xcassets */; };
@@ -33,6 +34,16 @@
 		F370F90E3D48ED9B8A2D8B74 /* BannerAnuncio.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8236D6E3BE305EBC35F7D72B /* BannerAnuncio.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		869E0AA4578973738B4056FD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = FA3FBD1DC741B800B69FBD8B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6898B07852DC9FB3801F1F97;
+			remoteInfo = Curriculo;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		062BAAF89DE98583605DD0D4 /* fr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		07E5EDD693828E1861EB8F89 /* ja */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ja; path = ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -48,6 +59,7 @@
 		36B7B664E141F23E999D985F /* MotorCurriculo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotorCurriculo.swift; sourceTree = "<group>"; };
 		390632AAC9F9EA20808A2DE0 /* pt-PT */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-PT"; path = "pt-PT.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		3BA6E1D8D2A89779D2BF132C /* NativoCartao.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativoCartao.swift; sourceTree = "<group>"; };
+		50C92C9825153A0B51C9A45D /* CurriculoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = CurriculoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		539124AB0E30B432D59C2BCF /* tr */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = tr; path = tr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		54968E974E495CAAA4D4CAB6 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		5AFE7B04809CF9E0D3DB3404 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
@@ -75,6 +87,7 @@
 		DC048A5A8410FFB99991D7FC /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
 		DCE3FA62EF396A8AFCCF9738 /* CurriculoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurriculoApp.swift; sourceTree = "<group>"; };
 		DF46ED0138BE52AD332C53B7 /* uk */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = uk; path = uk.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F1E62371790300EB0CE83200 /* LojaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LojaTests.swift; sourceTree = "<group>"; };
 		FB4626EA7222A818FD028246 /* vi */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = vi; path = vi.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FE72BF75FE8DE61CCE32A482 /* th */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = th; path = th.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		FEDC5D054A4BC0E79511F298 /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
@@ -150,10 +163,19 @@
 			path = ../..;
 			sourceTree = "<group>";
 		};
+		3B4B054681CFF7AF43971189 /* CurriculoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F1E62371790300EB0CE83200 /* LojaTests.swift */,
+			);
+			path = CurriculoUITests;
+			sourceTree = "<group>";
+		};
 		3F7BC44D3C153658CF557C7D /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				C5482CB1C4508C4F1FF2837A /* Curriculo.app */,
+				50C92C9825153A0B51C9A45D /* CurriculoUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -193,6 +215,7 @@
 			children = (
 				5E19A1B6D1CD2B4E1D8D0C6B /* Config */,
 				306A80D260B3637AEBC2B71B /* Curriculo */,
+				3B4B054681CFF7AF43971189 /* CurriculoUITests */,
 				36B73554AB6C7BCFD5558228 /* curriculum_app */,
 				169960ECF8DF2837AEBA328A /* Packages */,
 				3F7BC44D3C153658CF557C7D /* Products */,
@@ -202,6 +225,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		62AFF6C8F7CBF995848E1982 /* CurriculoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 28AB13382C392F4439AF9612 /* Build configuration list for PBXNativeTarget "CurriculoUITests" */;
+			buildPhases = (
+				1F98ADA8564B1E569A0DA293 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D1E042C3D06375684B05D332 /* PBXTargetDependency */,
+			);
+			name = CurriculoUITests;
+			packageProductDependencies = (
+			);
+			productName = CurriculoUITests;
+			productReference = 50C92C9825153A0B51C9A45D /* CurriculoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		6898B07852DC9FB3801F1F97 /* Curriculo */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AEC51612E46D90604C1BF857 /* Build configuration list for PBXNativeTarget "Curriculo" */;
@@ -237,6 +278,11 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 2600;
 				TargetAttributes = {
+					62AFF6C8F7CBF995848E1982 = {
+						DevelopmentTeam = KPX8MP8FP4;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 6898B07852DC9FB3801F1F97;
+					};
 					6898B07852DC9FB3801F1F97 = {
 						DevelopmentTeam = KPX8MP8FP4;
 						ProvisioningStyle = Automatic;
@@ -284,6 +330,7 @@
 			projectRoot = "";
 			targets = (
 				6898B07852DC9FB3801F1F97 /* Curriculo */,
+				62AFF6C8F7CBF995848E1982 /* CurriculoUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -348,6 +395,14 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		1F98ADA8564B1E569A0DA293 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5DF644369316116F644D6B03 /* LojaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		62460AAB8A4EB3C7EC87784A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -372,6 +427,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D1E042C3D06375684B05D332 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6898B07852DC9FB3801F1F97 /* Curriculo */;
+			targetProxy = 869E0AA4578973738B4056FD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		E8EF2C553A615404D638A460 /* InfoPlist.strings */ = {
@@ -496,6 +559,24 @@
 			};
 			name = Release;
 		};
+		39CE37FAEBB79AC040C098FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinie.curriculumapp.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Curriculo;
+			};
+			name = Debug;
+		};
 		509BEFE7D37E870C0EBB32BC /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -523,6 +604,24 @@
 				PRODUCT_NAME = Curriculo;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D296134FA2289203CAE9A056 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.vinie.curriculumapp.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Curriculo;
 			};
 			name = Release;
 		};
@@ -596,6 +695,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		28AB13382C392F4439AF9612 /* Build configuration list for PBXNativeTarget "CurriculoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				39CE37FAEBB79AC040C098FE /* Debug */,
+				D296134FA2289203CAE9A056 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		AEC51612E46D90604C1BF857 /* Build configuration list for PBXNativeTarget "Curriculo" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

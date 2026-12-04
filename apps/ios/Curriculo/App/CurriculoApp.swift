@@ -17,7 +17,22 @@ final class AppModelo: ObservableObject {
         base = try! BaseCompartilhada(pasta: pasta)
         metricas = MetricasFirebase.configurar()
         anuncios = Anuncios(config: .atual, metricas: metricas)
+        #if DEBUG
+        carregarCurriculoDaLoja()
+        #endif
     }
+
+    #if DEBUG
+    /// `-lojaCurriculo <arquivo.json>`: capturas da App Store (CurriculoUITests/LojaTests). Troca todos os currículos
+    /// do aparelho por este (o simulador lê o arquivo direto do Mac). Só no Debug.
+    private func carregarCurriculoDaLoja() {
+        let args = ProcessInfo.processInfo.arguments
+        guard let i = args.firstIndex(of: "-lojaCurriculo"), i + 1 < args.count,
+              let dados = FileManager.default.contents(atPath: args[i + 1]), let cv = try? JSON.ler(dados) else { return }
+        for c in repositorio.todos { repositorio.excluir(c.idCurriculo) }
+        repositorio.salvar(cv)
+    }
+    #endif
 }
 
 enum Rota: Hashable {

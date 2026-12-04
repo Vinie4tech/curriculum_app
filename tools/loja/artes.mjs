@@ -13,7 +13,8 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { execFileSync } from 'node:child_process'
+import { execFileSync, spawnSync } from 'node:child_process'
+import os from 'node:os'
 import { fileURLToPath } from 'node:url'
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
@@ -21,7 +22,24 @@ const SHARED = path.join(RAIZ, 'shared')
 const BRUTAS = path.join(RAIZ, 'store/screenshots/brutas')
 const META = path.join(RAIZ, 'fastlane/metadata/android')
 const TMP = path.join(RAIZ, 'store/screenshots/.tmp')
-const CHROME = process.env.CHROME || 'google-chrome'
+// Chrome do sistema (Linux), o do macOS ou o headless shell que o Playwright baixa (npx playwright install chromium-headless-shell).
+function acharChrome() {
+  if (process.env.CHROME) return process.env.CHROME
+  if (spawnSync('sh', ['-c', 'command -v google-chrome'], { stdio: 'ignore' }).status === 0) return 'google-chrome'
+  const mac = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+  if (fs.existsSync(mac)) return mac
+  for (const cache of [path.join(os.homedir(), 'Library/Caches/ms-playwright'), path.join(os.homedir(), '.cache/ms-playwright')]) {
+    if (!fs.existsSync(cache)) continue
+    for (const d of fs.readdirSync(cache).filter((d) => d.startsWith('chromium_headless_shell-')).sort().reverse()) {
+      const sub = fs.readdirSync(path.join(cache, d)).find((x) => x.startsWith('chrome-headless-shell-'))
+      const exe = sub && path.join(cache, d, sub, 'chrome-headless-shell')
+      if (exe && fs.existsSync(exe)) return exe
+    }
+  }
+  throw new Error('Chrome não encontrado: defina CHROME ou rode npx playwright install chromium-headless-shell')
+}
+const CHROME = acharChrome()
+const temConvert = spawnSync('sh', ['-c', 'command -v convert'], { stdio: 'ignore' }).status === 0
 const ler = (f) => JSON.parse(fs.readFileSync(f, 'utf8'))
 
 const ANDROID = {
@@ -93,7 +111,8 @@ function folha(chave, payload, modelo) {
   const f = paginaMotor(`folha-${chave}-${modelo}`, p, 'Curriculo.chamar("renderizar", window.__P);')
   chrome(['--force-device-scale-factor=2', '--window-size=810,1160', `--screenshot=${saida}`, url(f)])
   // A folha A4 começa em (8, 8) e mede 794 × 1123 px em escala 1.
-  execFileSync('convert', [saida, '-crop', '1588x2246+16+16', '+repage', saida])
+  if (temConvert) execFileSync('convert', [saida, '-crop', '1588x2246+16+16', '+repage', saida])
+  else execFileSync('sips', ['-c', '2246', '1588', '--cropOffset', '16', '16', saida], { stdio: 'ignore' })
   return saida
 }
 
@@ -123,6 +142,9 @@ const ESTILO = (chave, w, h) => `<!doctype html><html lang="${chave}" dir="${cha
       box-shadow:0 0 0 3px #3B3670,0 50px 100px rgba(15,10,60,.55),0 18px 40px rgba(15,10,60,.35)}
   .celular img{display:block;width:100%;border-radius:58px}
   .celular:after{content:"";position:absolute;top:30px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#0D0B1F}
+  .iphone .celular{border-radius:14%/6.4%}.iphone .celular img{border-radius:12.5%/5.7%}
+  .iphone .celular:after{top:1.6%;width:23%;height:auto;aspect-ratio:3.5;margin-left:-11.5%;border-radius:999px}
+  .ipad .celular{border-radius:46px;padding:16px}.ipad .celular img{border-radius:30px}.ipad .celular:after{display:none}
   .cartao{position:absolute;background:#fff;color:#1E1B4B;border-radius:40px;padding:38px;
       box-shadow:0 40px 90px rgba(15,10,60,.38),0 10px 24px rgba(15,10,60,.18)}
   .anel{position:relative;flex:none}
@@ -154,10 +176,22 @@ const selo = (icone, cor, x, y, t = 150) => `<div style="position:absolute;left:
   display:flex;align-items:center;justify-content:center;box-shadow:0 30px 60px rgba(15,10,60,.45);border:3px solid rgba(255,255,255,.35)">
   <svg width="${t * 0.52}" height="${t * 0.52}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONES[icone]}</svg></div>`
 
+/**
+ * Geometria de uma loja. As telas são desenhadas num palco de 1080 × 1920 (o da Play); outra loja desloca o palco
+ * (dy), escala (k) e centraliza (x) num quadro de w × h, e o cabeçalho (marca e título) fica no alto do quadro.
+ */
+export const PLAY = { w: 1080, h: 1920, x: 0, dy: 0, k: 1, aparelho: 'android' }
+const quadro = (c, classe, legenda, conteudo) => {
+  const L = c.layout || PLAY
+  return ESTILO(c.chave, L.w, L.h) + `<body class="${classe} ${L.aparelho}">${cabeca(c.t, legenda)}
+    <div style="position:absolute;left:${L.x}px;top:${L.dy}px;width:1080px;height:${(L.h - L.dy) / L.k}px;transform:scale(${L.k});transform-origin:0 0">
+    ${conteudo}</div></body></html>`
+}
+
 // ---------- As 5 telas ----------
 function tela1(c) {
   const ccs = [c.cc, ...BANDEIRAS.filter((x) => x !== c.cc)].slice(0, 9)
-  return ESTILO(c.chave, 1080, 1920) + `<body class="escuro">${cabeca(c.t, c.t.legendas[0])}
+  return quadro(c, 'escuro', c.t.legendas[0], `
     ${celular(c.brutas[1], 60, 610, 520, -7)}
     <div style="position:absolute;left:380px;top:640px;width:640px;transform:rotate(5deg);border-radius:10px;overflow:hidden;
          box-shadow:0 60px 120px rgba(10,6,40,.6),0 16px 40px rgba(10,6,40,.35)"><img src="${url(c.folhas[c.modelo])}" style="display:block;width:100%"></div>
@@ -167,13 +201,13 @@ function tela1(c) {
     <div style="position:absolute;left:0;right:0;bottom:92px;display:flex;justify-content:center;gap:14px">
       ${ccs.map((cc) => `<span style="width:92px;height:92px;border-radius:50%;background:rgba(255,255,255,.95);display:flex;align-items:center;justify-content:center;font-size:54px;
         box-shadow:0 10px 24px rgba(10,6,40,.35)">${bandeira(cc)}</span>`).join('')}</div>
-  </body></html>`
+  `)
 }
 function tela2(c) {
   const dica = c.ats.itens.find((i) => i.nivel !== 'erro')
   const bom = !c.ats.itens.some((i) => i.nivel === 'erro' || i.nivel === 'aviso')
   const lado = c.rtl ? 'left' : 'right'
-  return ESTILO(c.chave, 1080, 1920) + `<body class="claro">${cabeca(c.t, c.t.legendas[1])}
+  return quadro(c, 'claro', c.t.legendas[1], `
     ${celular(c.brutas[2], c.rtl ? 400 : 60, 560, 620)}
     <div class="cartao" style="${lado}:44px;top:860px;width:560px">
       <div style="display:flex;align-items:center;gap:28px">${anel(c.ats.pontuacao, 190)}
@@ -181,11 +215,11 @@ function tela2(c) {
       ${bom ? `<div style="margin-top:28px;padding:22px 24px;border-radius:24px;background:#DCFCE7;color:#14532D;font-size:29px;line-height:1.35;font-weight:600">✓ ${esc(c.ui['ats.allGood'])}</div>` : ''}
       ${dica ? `<div style="margin-top:18px;padding:22px 24px;border-radius:24px;background:#EEF2FF;font-size:27px;line-height:1.38">
         <div style="font-weight:800;color:#4338CA;margin-bottom:6px">💡 ${esc(c.ui['ats.level.' + dica.nivel])}</div>${esc(dica.texto)}</div>` : ''}
-    </div></body></html>`
+    </div>`)
 }
 function tela3(c) {
   const v = c.vaga, lado = c.rtl ? 'left' : 'right'
-  return ESTILO(c.chave, 1080, 1920) + `<body class="escuro">${cabeca(c.t, c.t.legendas[2])}
+  return quadro(c, 'escuro', c.t.legendas[2], `
     ${celular(c.brutas[3], c.rtl ? 470 : 50, 600, 560, c.rtl ? 4 : -4)}
     <div class="cartao" style="${lado}:40px;top:820px;width:600px">
       <div style="display:flex;align-items:center;gap:26px">${anel(v.percentual, 170, v.percentual >= 70 ? '#22C55E' : '#F59E0B')}
@@ -194,28 +228,28 @@ function tela3(c) {
       <div>${v.presentes.slice(0, 6).map((p) => `<span class="chip ok">✓ ${esc(p)}</span>`).join('')}</div>
       ${v.faltando.length ? `<div class="rot">${esc(c.ui['ats.job.missing'])}</div>
       <div>${v.faltando.slice(0, 3).map((p) => `<span class="chip falta">＋ ${esc(p)}</span>`).join('')}</div>` : ''}
-    </div></body></html>`
+    </div>`)
 }
 function tela4(c) {
   const ordem = [...MODELOS]
   const pos = [[30, 860, -13], [250, 790, -4.5], [470, 790, 4.5], [690, 860, 13]]
-  return ESTILO(c.chave, 1080, 1920) + `<body class="claro">${cabeca(c.t, c.t.legendas[3])}
+  return quadro(c, 'claro', c.t.legendas[3], `
     <div style="position:absolute;top:520px;left:0;right:0;display:flex;justify-content:center;gap:16px">
       <span class="chip ok" style="font-size:30px;padding:14px 26px">✓ ${esc(c.ui['template.atsSafe'])}</span>
       <span class="chip" style="font-size:30px;padding:14px 26px;background:#E0E7FF;color:#3730A3">PDF</span></div>
     ${ordem.map((m, i) => { const [x, y, r] = pos[i]; return `<div style="position:absolute;left:${x}px;top:${y}px;width:360px;transform:rotate(${r}deg);transform-origin:50% 100%">
       <div style="border-radius:8px;overflow:hidden;box-shadow:0 40px 80px rgba(30,27,75,.30),0 10px 24px rgba(30,27,75,.18)"><img src="${url(c.folhas[m])}" style="display:block;width:100%"></div>
       <div style="text-align:center;margin-top:26px"><span class="chip" style="margin:0;background:#1E1B4B;color:#fff;font-size:28px">${esc(c.ui['template.' + m])}</span></div></div>` }).join('')}
-  </body></html>`
+  `)
 }
 function tela5(c) {
-  return ESTILO(c.chave, 1080, 1920) + `<body class="escuro">${cabeca(c.t, c.t.legendas[4])}
+  return quadro(c, 'escuro', c.t.legendas[4], `
     ${celular(c.brutas[5], 230, 600, 620)}
     ${selo('cadeado', 'linear-gradient(145deg,#4ADE80,#16A34A)', 70, 820)}
     ${selo('celular', 'linear-gradient(145deg,#818CF8,#4F46E5)', 860, 1000)}
     ${selo('nuvem', 'linear-gradient(145deg,#C084FC,#7C3AED)', 80, 1230)}
     ${selo('documento', 'linear-gradient(145deg,#FBBF24,#D97706)', 850, 1440)}
-  </body></html>`
+  `)
 }
 function destaque(c) {
   return ESTILO(c.chave, 1024, 500) + `<body class="escuro"><div class="pontos" style="-webkit-mask-image:none"></div>
@@ -231,7 +265,21 @@ function destaque(c) {
   </body></html>`
 }
 
-// ---------- Execução ----------
+// ---------- Peças para outras lojas (tools/loja/artes-ios.mjs) ----------
+/** Tudo o que as telas precisam de uma versão de textos, menos as capturas (c.brutas) e a geometria (c.layout). */
+export function contexto(chave) {
+  const t = ler(path.join(RAIZ, 'store/textos', `${chave}.json`))
+  const pronto = path.join(TMP, chave); fs.mkdirSync(pronto, { recursive: true })
+  const payload = payloadDe(chave)
+  const { ats, vaga } = resultados(chave, payload)
+  const modelo = payload.resume.meta.template
+  const folhas = Object.fromEntries([...new Set([...MODELOS, modelo])].map((m) => [m, folha(chave, payload, m)]))
+  return { chave, t, ui: payload.ui, ats, vaga, folhas, modelo, cc: payload.resume.meta.countryCode || 'US', rtl: chave === 'ar' }
+}
+export { RAIZ, TMP, ESTILO, esc, url, png, prepararMotor, celular, anel, nomeCurto, tela1, tela2, tela3, tela4, tela5 }
+
+// ---------- Execução (Google Play) ----------
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
 prepararMotor()
 const chaves = process.argv.slice(2).length ? process.argv.slice(2) : Object.keys(ANDROID)
 let n = 0
@@ -239,12 +287,9 @@ for (const chave of chaves) {
   const t = ler(path.join(RAIZ, 'store/textos', `${chave}.json`))
   const brutas = Object.fromEntries([1, 2, 3, 5].map((i) => [i, path.join(BRUTAS, chave, `${i}.png`)]))
   if (!Object.values(brutas).every((f) => fs.existsSync(f))) { console.error(`${chave}: faltam capturas`); process.exitCode = 1; continue }
-  const pronto = path.join(TMP, chave); fs.mkdirSync(pronto, { recursive: true })
-  const payload = payloadDe(chave)
-  const { ats, vaga } = resultados(chave, payload)
-  const modelo = payload.resume.meta.template
-  const folhas = Object.fromEntries([...new Set([...MODELOS, modelo])].map((m) => [m, folha(chave, payload, m)]))
-  const c = { chave, t, ui: payload.ui, brutas, ats, vaga, folhas, modelo, cc: payload.resume.meta.countryCode || 'US', rtl: chave === 'ar' }
+  const pronto = path.join(TMP, chave)
+  const c = { ...contexto(chave), brutas }
+  const { ats, vaga } = c
   ;[tela1, tela2, tela3, tela4, tela5].forEach((f, i) => png(f(c), 1080, 1920, path.join(pronto, `${i + 1}.png`)))
   png(destaque(c), 1024, 500, path.join(pronto, 'featureGraphic.png'))
   for (const loc of ANDROID[chave]) {
@@ -258,3 +303,4 @@ for (const chave of chaves) {
   console.log('ok', chave, `ATS ${ats.pontuacao}`, `vaga ${vaga.percentual}%`)
 }
 console.log(`Artes em ${n} locales do Google Play.`)
+}

@@ -39,6 +39,8 @@ GoogleService-Info.plist
 # Artes de loja: regeneradas por tools/loja/artes.mjs a partir de store/screenshots/brutas
 store/screenshots/.tmp/
 fastlane/metadata/android/*/images/
+# … e as da App Store, por tools/loja/artes-ios.mjs a partir de store/screenshots/brutas-ios
+fastlane/screenshots/
 __pycache__/
 apps/ios/CurriculoKit/.swiftpm/
 apps/ios/CurriculoKit/.build/

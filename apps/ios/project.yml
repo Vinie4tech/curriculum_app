@@ -47,6 +47,7 @@ targets:
     # Scheme compartilhado (xcshareddata): o Xcode Cloud só enxerga schemes compartilhados.
     scheme:
       gatherCoverageData: false
+      testTargets: [CurriculoUITests]
     sources:
       - path: Curriculo
       # A base única inteira (perfis, presets, editor, i18n e o motor HTML/JS), como pasta no bundle.
@@ -112,3 +113,18 @@ targets:
           - ${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Info.plist
           - $(TARGET_BUILD_DIR)/$(UNLOCALIZED_RESOURCES_FOLDER_PATH)/GoogleService-Info.plist
           - $(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)
+
+  # Capturas da App Store (tools/loja/capturas-ios.mjs). Fora do Archive: o Xcode Cloud não roda testes.
+  CurriculoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: CurriculoUITests
+    dependencies:
+      - target: Curriculo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.vinie.curriculumapp.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Curriculo
+        CODE_SIGN_STYLE: Automatic
