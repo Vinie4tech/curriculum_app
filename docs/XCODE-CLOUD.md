@@ -1,13 +1,13 @@
 # Xcode Cloud (iOS)
 
-Build de loja pela tag `ios/v<versao>-b<build>`, com os valores de `config/app.json` (hoje `ios/v2.0.0-b201`).
+Build de loja pela tag `ios/v<versao>-b<build>`, com os valores de `config/app.json` (hoje `ios/v2.0.1-b202`).
 O hook `apps/ios/ci_scripts/ci_post_clone.sh` recusa uma tag que não bata com o `config/app.json` do commit.
 
 ## Lançar uma versão
 
 1. Suba `versao` e/ou `build` em `config/app.json` (o build precisa ser maior que o último enviado nessa versão).
 2. `node apps/ios/scripts/preparar.mjs && (cd apps/ios && xcodegen generate)` e faça commit (inclui o `.xcodeproj`).
-3. `git tag ios/v2.0.0-b201 && git push origin ios/v2.0.0-b201`
+3. `git tag ios/v2.0.1-b202 && git push origin ios/v2.0.1-b202`
 
 ## Projeto versionado
 
