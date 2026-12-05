@@ -14,7 +14,8 @@ googleServices { missingGoogleServicesStrategy = com.google.gms.googleservices.G
 
 /** config/app.json: fonte única de IDs (lojas e AdMob), lida também pelo iOS e pelo fastlane. */
 @Suppress("UNCHECKED_CAST")
-val config = JsonSlurper().parse(rootDir.resolve("../../config/app.json")) as Map<String, Any>
+// Lido por providers.fileContents: o cache de configuração do Gradle passa a invalidar quando o arquivo muda.
+val config = JsonSlurper().parseText(providers.fileContents(rootProject.layout.projectDirectory.file("../../config/app.json")).asText.get()) as Map<String, Any>
 @Suppress("UNCHECKED_CAST")
 val cfgAndroid = config["android"] as Map<String, Any>
 @Suppress("UNCHECKED_CAST")

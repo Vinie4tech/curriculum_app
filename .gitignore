@@ -43,3 +43,4 @@ fastlane/screenshots/
 __pycache__/
 apps/ios/CurriculoKit/.swiftpm/
 apps/ios/CurriculoKit/.build/
+apps/android/build-logic/.gradle/

@@ -34,7 +34,8 @@ const APARELHOS = [
 /** Renderiza e ajusta ao tamanho exato (o Chrome arredonda o fator de escala). */
 function renderizar(html, [w, h], escala, [pw, ph], saida) {
   png(html, w, h, saida, escala)
-  execFileSync('sips', ['-z', String(ph), String(pw), saida], { stdio: 'ignore' })
+  if (process.platform === 'darwin') execFileSync('sips', ['-z', String(ph), String(pw), saida], { stdio: 'ignore' })
+  else execFileSync('convert', [saida, '-resize', `${pw}x${ph}!`, saida])
 }
 
 /** Três iPhones no centro, sem texto: prévia no meio (maior), ATS e vaga dos lados. */
