@@ -1,1 +1,1 @@
-Ứng dụng hoàn toàn mới: CV theo định dạng từng quốc gia, điểm ATS kèm gợi ý, so khớp từ khóa với tin tuyển dụng và PDF có văn bản thật. Nay có 21 ngôn ngữ.
+Cải thiện hiệu năng và sửa lỗi nhỏ.

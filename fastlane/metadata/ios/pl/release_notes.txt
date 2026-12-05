@@ -1,1 +1,1 @@
-Zupełnie nowa aplikacja: CV w formacie każdego kraju, ocena ATS ze wskazówkami, porównanie z ogłoszeniem i PDF z prawdziwym tekstem. Teraz w 21 językach.
+Poprawa wydajności i drobne poprawki.

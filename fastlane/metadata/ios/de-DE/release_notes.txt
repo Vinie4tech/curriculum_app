@@ -1,1 +1,1 @@
-Komplett neue App: Lebenslauf im Format jedes Landes, ATS-Score mit Tipps, Abgleich mit der Stellenanzeige und PDFs mit echtem Text. Jetzt in 21 Sprachen.
+Leistungsverbesserungen und kleine Fehlerbehebungen.
