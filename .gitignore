@@ -32,9 +32,8 @@ tools/render-gate/saida/
 fastlane/report.xml
 fastlane/README.md
 
-# Firebase (fora do Git; ver docs/CREDENCIAIS.md)
-google-services.json
-GoogleService-Info.plist
+# Firebase: google-services.json e GoogleService-Info.plist ficam no Git, como no busão.
+# Não são segredo: vão dentro do app publicado. As chaves de serviço (pc-api.json, asc-api.json) continuam fora.
 
 # Artes de loja: regeneradas por tools/loja/artes.mjs a partir de store/screenshots/brutas
 store/screenshots/.tmp/

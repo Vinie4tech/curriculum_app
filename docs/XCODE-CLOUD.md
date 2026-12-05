@@ -1,13 +1,13 @@
 # Xcode Cloud (iOS)
 
-Build de loja pela tag `ios/v<versao>-b<build>`, com os valores de `config/app.json` (hoje `ios/v2.0.0-b200`).
+Build de loja pela tag `ios/v<versao>-b<build>`, com os valores de `config/app.json` (hoje `ios/v2.0.0-b201`).
 O hook `apps/ios/ci_scripts/ci_post_clone.sh` recusa uma tag que não bata com o `config/app.json` do commit.
 
 ## Lançar uma versão
 
 1. Suba `versao` e/ou `build` em `config/app.json` (o build precisa ser maior que o último enviado nessa versão).
 2. `node apps/ios/scripts/preparar.mjs && (cd apps/ios && xcodegen generate)` e faça commit (inclui o `.xcodeproj`).
-3. `git tag ios/v2.0.0-b200 && git push origin ios/v2.0.0-b200`
+3. `git tag ios/v2.0.0-b201 && git push origin ios/v2.0.0-b201`
 
 ## Projeto versionado
 
@@ -23,5 +23,4 @@ e faça commit do resultado.
 - Início: **Tag Changes**, padrão `ios/` (prefixo). Sem início por branch, para não gerar build a cada push.
 - Ação: Archive, iOS, qualquer dispositivo, distribuição App Store Connect.
 - Pós-ação: TestFlight (testes internos).
-- Variável secreta `GOOGLE_SERVICE_INFO_PLIST_B64` = `base64 -i GoogleService-Info.plist`. Build por tag falha sem ela;
-  build manual por branch segue sem Firebase.
+- Sem variáveis de ambiente: o `GoogleService-Info.plist` está no Git (como no busão). Build por tag falha sem ele.

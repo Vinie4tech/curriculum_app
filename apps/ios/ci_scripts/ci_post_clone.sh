@@ -22,13 +22,10 @@ echo "Build ${esperada} (tag: ${CI_TAG:-nenhuma})"
 
 node apps/ios/scripts/preparar.mjs
 
-# Firebase: o plist entra por variável secreta do Xcode Cloud (base64), nunca pelo Git.
-if [ -n "${GOOGLE_SERVICE_INFO_PLIST_B64:-}" ]; then
-  printf '%s' "$GOOGLE_SERVICE_INFO_PLIST_B64" | base64 --decode > apps/ios/Config/GoogleService-Info.plist
-  echo "GoogleService-Info.plist instalado"
-elif [ -n "${CI_TAG:-}" ]; then
-  # Build de loja sem Firebase perde Analytics e Crashlytics em silêncio: melhor falhar.
-  echo "GOOGLE_SERVICE_INFO_PLIST_B64 não definida no workflow: build de loja sem Firebase." >&2
+# Firebase: o plist está no Git (apps/ios/Config/GoogleService-Info.plist), como no busão.
+# Build de loja sem ele perderia Analytics e Crashlytics em silêncio: melhor falhar.
+if [ -n "${CI_TAG:-}" ] && [ ! -f apps/ios/Config/GoogleService-Info.plist ]; then
+  echo "apps/ios/Config/GoogleService-Info.plist ausente: build de loja sem Firebase." >&2
   exit 1
 fi
 

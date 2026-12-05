@@ -87,7 +87,7 @@ targets:
         Debug:
           SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
     postBuildScripts:
-      # GoogleService-Info.plist fica fora do Git (no Xcode Cloud vem de GOOGLE_SERVICE_INFO_PLIST_B64). Copiado por script,
+      # GoogleService-Info.plist fica no Git (como no busão). Copiado por script,
       # e não como recurso, para o build não quebrar sem ele: o app só pula o Firebase (Metricas.swift).
       - name: Firebase plist
         basedOnDependencyAnalysis: false

@@ -2,7 +2,7 @@
   "$comentario": "Fonte única de IDs do app. Lida por apps/android (Gradle), apps/ios/scripts/preparar.mjs e fastlane. Não há segredo aqui.",
   "nome": "Currículo ATS",
   "versao": "2.0.0",
-  "build": 200,
+  "build": 201,
   "android": {
     "applicationId": "com.vinie.curriculumapp",
     "playConsoleAppId": "4975941796860130168",
