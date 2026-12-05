@@ -50,5 +50,10 @@
     "ja",
     "ko",
     "zh-Hans"
-  ]
+  ],
+  "loja": {
+    "suporte": "https://vinieplus.netlify.app/",
+    "marketing": "https://vinieplus.netlify.app/",
+    "privacidade": "https://vinie4apps.blogspot.com/p/privacy-policy.html"
+  }
 }

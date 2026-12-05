@@ -1,0 +1,1 @@
+App completamente nuova: curriculum nel formato di ogni paese, punteggio ATS con consigli, confronto con l’annuncio e PDF con testo reale. Ora in 21 lingue.

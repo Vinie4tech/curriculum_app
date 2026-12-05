@@ -1,0 +1,1 @@
+App novo, refeito de raiz: CV no formato de cada país, nota ATS com dicas, comparação com a oferta e PDF com texto real. Agora em 21 idiomas.

@@ -1,0 +1,1 @@
+App nueva, rehecha desde cero: currículum con el formato de cada país, puntaje ATS con consejos, comparación con la vacante y PDF con texto real. Ahora en 21 idiomas.

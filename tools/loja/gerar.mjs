@@ -43,7 +43,8 @@ const MAPA = {
   ko: { ios: ['ko'], android: ['ko-KR'], app: 'ko' },
   'zh-Hans': { ios: ['zh-Hans'], android: ['zh-CN'], app: 'zh-Hans' },
 }
-const LIMITES = { nome: 30, subtitulo: 30, palavras: 100, promo: 170, curta: 80, destaque: 60, tela: 20 }
+const LIMITES = { nome: 30, subtitulo: 30, palavras: 100, promo: 170, curta: 80, destaque: 60, tela: 20, novidades: 500 }
+const LOJA = JSON.parse(fs.readFileSync(path.join(RAIZ, 'config/app.json'), 'utf8')).loja
 const ANDROID_VALUES = { en: 'values', 'pt-BR': 'values-pt-rBR', 'pt-PT': 'values-pt-rPT', id: 'values-in', 'zh-Hans': 'values-zh-rCN' }
 
 const n = (s) => [...s].length
@@ -91,6 +92,10 @@ for (const [chave, m] of Object.entries(MAPA)) {
     escrever(path.join(d, 'keywords.txt'), t.palavras)
     escrever(path.join(d, 'promotional_text.txt'), t.promo)
     escrever(path.join(d, 'description.txt'), t.descricaoTexto)
+    escrever(path.join(d, 'release_notes.txt'), t.novidades)
+    escrever(path.join(d, 'support_url.txt'), LOJA.suporte)
+    escrever(path.join(d, 'marketing_url.txt'), LOJA.marketing)
+    escrever(path.join(d, 'privacy_url.txt'), LOJA.privacidade)
     nIos++
   }
   if (!m.app) continue
