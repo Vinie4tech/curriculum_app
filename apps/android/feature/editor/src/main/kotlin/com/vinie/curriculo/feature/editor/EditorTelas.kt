@@ -128,7 +128,8 @@ fun EditorTela(id: String, onVoltar: () -> Unit, onSecao: (String) -> Unit, onCo
                                 Text(t("tip.$d"), style = MaterialTheme.typography.bodySmall)
                             }
                         }
-                        if (pais.internacional || perfil.dicas.isEmpty()) Text(t("tip.intl.english"), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp))
+                        // Só quando a lista do perfil ainda não traz essa dica (o perfil Internacional já traz).
+                        if ((pais.internacional || perfil.dicas.isEmpty()) && "intl.english" !in perfil.dicas.take(3)) Text(t("tip.intl.english"), style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 6.dp))
                     }
                 }
             }
